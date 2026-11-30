@@ -180,7 +180,11 @@
     "kind": "search",
     "start": 10.9,
     "duration": 7,
-    "source": "1920x884"
+    "source": "1920x884",
+    "checks": {
+      "wildRift": "title",
+      "motion": 7.48
+    }
   },
   "vi": {
     "src": "clips/vi-creator.mp4",
@@ -213,7 +217,11 @@
     "kind": "short",
     "start": 5.9,
     "duration": 7,
-    "source": "1080x1920"
+    "source": "1080x1920",
+    "checks": {
+      "wildRift": "title",
+      "motion": 5.11
+    }
   },
   "sion": {
     "src": "clips/sion-creator.mp4",
@@ -663,6 +671,96 @@
     "checks": {
       "wildRift": "tags",
       "motion": 5.54
+    }
+  },
+  "ksant": {
+    "src": "clips/ksant-creator.mp4",
+    "creator": "YO en WILD RIFT",
+    "channel": "https://www.youtube.com/channel/UC4E3m809PPsFa_EXf2ihuCg",
+    "url": "https://www.youtube.com/watch?v=hUs9HLtkXcU",
+    "title": "First Time vs K’Sante… I Absolutely Stomped Him! 🔥 YO en WILD RIFT",
+    "kind": "search",
+    "start": 157.9,
+    "duration": 7,
+    "source": "1920x1080",
+    "checks": {
+      "wildRift": "title",
+      "motion": 4.89
+    }
+  },
+  "soraka": {
+    "src": "clips/soraka-creator.mp4",
+    "creator": "iTzSTU4RT",
+    "channel": "https://www.youtube.com/channel/UCENcTdPf7Or6mHoFDHJAoFQ",
+    "url": "https://www.youtube.com/watch?v=9E-ZIdsFir4",
+    "title": "NEVER DIVE A SORAKA 🤣 #wildrift",
+    "kind": "short",
+    "start": 14.7,
+    "duration": 7,
+    "source": "1080x1920",
+    "checks": {
+      "wildRift": "title",
+      "motion": 0.98
+    }
+  },
+  "renekton": {
+    "src": "clips/renekton-creator.mp4",
+    "creator": "Royal - Wild Rift Gameplay",
+    "channel": "https://www.youtube.com/channel/UCDbCg9iFLrkX8ZJaMwvpbOw",
+    "url": "https://www.youtube.com/watch?v=0rVmnoWRKS0",
+    "title": "Wild Rift: RENEKTON DAMAGE IS INSANE WTF",
+    "kind": "highlights",
+    "start": 811.1,
+    "duration": 7,
+    "source": "1920x1080",
+    "checks": {
+      "wildRift": "title",
+      "motion": 2.93
+    }
+  },
+  "annie": {
+    "src": "clips/annie-creator.mp4",
+    "creator": "Rebengga",
+    "channel": "https://www.youtube.com/channel/UCkMQiW_cWYX3g6A0B5Mxoag",
+    "url": "https://www.youtube.com/watch?v=oTcOpYmpcpI",
+    "title": "WILD RIFT ANNIE COMBO TUTORIAL 101 #wildrift #rebengga",
+    "kind": "short",
+    "start": 16.1,
+    "duration": 7,
+    "source": "1080x1920",
+    "checks": {
+      "wildRift": "title",
+      "motion": 3.92
+    }
+  },
+  "janna": {
+    "src": "clips/janna-creator.mp4",
+    "creator": "SierraWithLove",
+    "channel": "https://www.youtube.com/channel/UC5-o3pCyKZgH65lBx_ItLxA",
+    "url": "https://www.youtube.com/watch?v=H2IV-TRcVaY",
+    "title": "Janna got a Crazy Rework in Wild Rift!",
+    "kind": "short",
+    "start": 9.6,
+    "duration": 7,
+    "source": "1080x1920",
+    "checks": {
+      "wildRift": "title",
+      "motion": 1.38
+    }
+  },
+  "garen": {
+    "src": "clips/garen-creator.mp4",
+    "creator": "OUTSIDER WR",
+    "channel": "https://www.youtube.com/channel/UC-QXKllezN9OxLh6S-F8B9g",
+    "url": "https://www.youtube.com/watch?v=a0aGqQh6pHY",
+    "title": "1,560 True Damage?! Garen Is Too Broken Right Now",
+    "kind": "meta",
+    "start": 3.7,
+    "duration": 7,
+    "source": "1920x1080",
+    "checks": {
+      "wildRift": "tags",
+      "motion": 5.26
     }
   }
 }

@@ -1,376 +1,250 @@
 {
-  "patch": "7.3f",
+  "patch": "7.3g",
   "week": {
-    "start": "2026-11-16",
-    "end": "2026-11-22"
+    "start": "2026-11-30",
+    "end": "2026-12-06"
   },
   "rank": "Master+",
-  "syncedAt": "2026-11-23",
-  "version": "7.3f",
-  "date": "2026-11-11",
-  "notesVersion": "7.3f",
+  "syncedAt": "2026-11-30",
+  "version": "7.3g",
+  "date": "2026-11-25",
+  "notesVersion": "7.3g",
   "buffs": [
     {
-      "key": "yasuo",
-      "name": "Yasuo",
+      "key": "vayne",
+      "name": "Vayne",
       "type": "buff",
-      "summary": "Sweeping Blade rises to 70/90/110/130 base damage and Yasuo's armor per level goes from 4.3 to 5.2.",
+      "summary": "Final Hour grants 40/50/60 bonus attack damage and Silver Bolts' passive goes to 5.5/7/8.5/10%.",
       "abilities": [
         {
-          "slot": "E",
-          "name": "Sweeping Blade"
-        }
-      ],
-      "palette": [
-        "#56acff",
-        "#dd90b0"
-      ]
-    },
-    {
-      "key": "lucian",
-      "name": "Lucian",
-      "type": "buff",
-      "summary": "Lightslinger's second shot goes to 45/55/65% attack damage and Piercing Light to 120% bonus attack damage.",
-      "abilities": [
-        {
-          "slot": "P",
-          "name": "Lightslinger"
-        },
-        {
-          "slot": "Q",
-          "name": "Piercing Light"
-        }
-      ],
-      "palette": [
-        "#ff9389",
-        "#7babf6"
-      ]
-    },
-    {
-      "key": "rumble",
-      "name": "Rumble",
-      "type": "buff",
-      "summary": "The Equalizer goes to 800/1,200/1,600 (+220% AP) and Junkyard Titan's basic attack magic damage to 25% AP.",
-      "abilities": [
-        {
-          "slot": "P",
-          "name": "Junkyard Titan"
+          "slot": "W",
+          "name": "Silver Bolts"
         },
         {
           "slot": "R",
-          "name": "The Equalizer"
+          "name": "Final Hour"
         }
       ],
       "palette": [
-        "#ff986e",
-        "#a48eea"
+        "#ee65c9",
+        "#5f8fff"
       ]
     },
-    {
-      "key": "graves",
-      "name": "Graves",
-      "type": "buff",
-      "summary": "Graves's base armor goes from 36 to 40 and his armor per level from 4.5 to 5.",
-      "abilities": [],
-      "palette": [
-        "#ff8b7b",
-        "#93b9d1"
-      ]
-    },
-    {
-      "key": "akshan",
-      "name": "Akshan",
-      "type": "buff",
-      "summary": "Akshan's base magic resistance goes from 30 to 34.",
-      "abilities": [],
-      "palette": [
-        "#ffaa61",
-        "#93b2d7"
-      ]
-    }
-  ],
-  "nerfs": [
-    {
-      "key": "kalista",
-      "name": "Kalista",
-      "type": "nerf",
-      "summary": "Pierce's base damage goes to 30/110/190/270: lower on the first three ranks, 5 more at rank 4.",
-      "abilities": [
-        {
-          "slot": "Q",
-          "name": "Pierce"
-        }
-      ],
-      "palette": [
-        "#37daff",
-        "#cfa5a9"
-      ]
-    },
-    {
-      "key": "shen",
-      "name": "Shen",
-      "type": "nerf",
-      "summary": "Stand United now has a 120/110/100-second cooldown and its base shield drops to 160/260/360.",
-      "abilities": [
-        {
-          "slot": "R",
-          "name": "Stand United"
-        }
-      ],
-      "palette": [
-        "#7e70ff",
-        "#7e8bff"
-      ]
-    },
-    {
-      "key": "kassadin",
-      "name": "Kassadin",
-      "type": "nerf",
-      "summary": "Kassadin's base magic resistance goes from 38 to 34 and Force Pulse's AP ratio from 60% to 50%.",
-      "abilities": [
-        {
-          "slot": "E",
-          "name": "Force Pulse"
-        }
-      ],
-      "palette": [
-        "#9c71ff",
-        "#d795b0"
-      ]
-    }
-  ],
-  "adjustments": [],
-  "items": [
-    {
-      "key": "ludens-echo",
-      "name": "Luden's Echo",
-      "type": "buff",
-      "summary": "Discordic Echo goes to 80 + 9% AP for the first projectile and 22.5 + 1.4% AP for the following ones.",
-      "image": "items/ludens-echo.webp"
-    },
-    {
-      "key": "rod-of-ages",
-      "name": "Rod of Ages",
-      "type": "buff",
-      "summary": "Rod of Ages costs 2,600 gold, Eternity refunds 20% mana and Veteran gives 20 health and 40 mana per stack.",
-      "image": "items/rod-of-ages.png"
-    },
-    {
-      "key": "lich-bane",
-      "name": "Lich Bane",
-      "type": "buff",
-      "summary": "Lich Bane gives 6% movement speed and Spellblade goes to a 50% AP ratio.",
-      "image": "items/lich-bane.webp"
-    },
-    {
-      "key": "morellonomicon",
-      "name": "Morellonomicon",
-      "type": "buff",
-      "summary": "Morellonomicon costs 2,550 gold instead of 2,650.",
-      "image": "items/morellonomicon.webp"
-    },
-    {
-      "key": "hextech-rocketbelt",
-      "name": "Hextech Rocketbelt",
-      "type": "buff",
-      "summary": "Hextech Rocketbelt costs 2,650 gold, gives 300 health and Protobelt deals 110 + 15% AP.",
-      "image": "items/hextech-rocketbelt.png"
-    },
-    {
-      "key": "goredrinker",
-      "name": "Goredrinker",
-      "type": "buff",
-      "summary": "Goredrinker gives 45 attack damage and 400 health.",
-      "image": "items/goredrinker.png"
-    },
-    {
-      "key": "liandrys-torment",
-      "name": "Liandry's Torment",
-      "type": "nerf",
-      "summary": "Liandry's Torment gives 60 AP instead of 70.",
-      "image": "items/liandrys-torment.webp"
-    },
-    {
-      "key": "bulwark-of-the-mountain",
-      "name": "Bulwark of the Mountain",
-      "type": "nerf",
-      "summary": "Soulcast grants 60 gold per minute instead of 75.",
-      "image": "items/bulwark-of-the-mountain.webp"
-    },
-    {
-      "key": "black-mist-scythe",
-      "name": "Black Mist Scythe",
-      "type": "nerf",
-      "summary": "Soulcast grants 60 gold per minute instead of 75.",
-      "image": "items/black-mist-scythe.png"
-    },
-    {
-      "key": "eclipse",
-      "name": "Eclipse",
-      "type": "nerf",
-      "summary": "Eclipse gives 60 attack damage instead of 65.",
-      "image": "items/eclipse.webp"
-    }
-  ],
-  "effects": [
     {
       "key": "irelia",
       "name": "Irelia",
-      "type": "adjust",
-      "wrBefore": 47.74,
-      "wrAfter": 44.76,
-      "wrDelta": -2.98,
-      "days": 10,
-      "pickBefore": 1.28,
-      "pickAfter": 1.09,
-      "pickDelta": -0.19,
+      "type": "buff",
+      "summary": "Irelia goes to 62 base attack damage and Bladesurge comes back in 8/7/6/5s with 11/13/15/17% healing.",
+      "abilities": [
+        {
+          "slot": "Q",
+          "name": "Bladesurge"
+        }
+      ],
       "palette": [
         "#ff8791",
         "#a388f1"
       ]
     },
     {
-      "key": "viktor",
-      "name": "Viktor",
-      "type": "adjust",
-      "wrBefore": 49.66,
-      "wrAfter": 51.86,
-      "wrDelta": 2.2,
-      "days": 10,
-      "pickBefore": 3.47,
-      "pickAfter": 6.03,
-      "pickDelta": 2.56,
+      "key": "garen",
+      "name": "Garen",
+      "type": "buff",
+      "summary": "Judgment trades base damage for higher ratios (30/36/42/48% attack damage) and its armor shred goes to 15%.",
+      "abilities": [
+        {
+          "slot": "E",
+          "name": "Judgment"
+        }
+      ],
       "palette": [
-        "#86b0e5",
-        "#f58f98"
+        "#fe948a",
+        "#3e7eff"
       ]
     },
     {
-      "key": "kassadin",
-      "name": "Kassadin",
-      "type": "nerf",
-      "wrBefore": 50.68,
-      "wrAfter": 52.11,
-      "wrDelta": 1.43,
-      "days": 10,
-      "pickBefore": 1.63,
-      "pickAfter": 1.07,
-      "pickDelta": -0.56,
+      "key": "sylas",
+      "name": "Sylas",
+      "type": "buff",
+      "summary": "Chain Lash's explosion deals 35% of its damage to minions and Kingslayer's healing ratio from bonus health goes to 6.5%.",
+      "abilities": [
+        {
+          "slot": "Q",
+          "name": "Chain Lash"
+        },
+        {
+          "slot": "W",
+          "name": "Kingslayer"
+        }
+      ],
       "palette": [
-        "#9c71ff",
+        "#a09be0",
+        "#d795b0"
+      ]
+    }
+  ],
+  "nerfs": [
+    {
+      "key": "smolder",
+      "name": "Smolder",
+      "type": "nerf",
+      "summary": "Achooo! now comes back in 13/12/11/10s and Flap, Flap, Flap in 22/19/16/13s.",
+      "abilities": [
+        {
+          "slot": "W",
+          "name": "Achooo!"
+        },
+        {
+          "slot": "E",
+          "name": "Flap, Flap, Flap"
+        }
+      ],
+      "palette": [
+        "#ff7c6d",
+        "#89a0f3"
+      ]
+    }
+  ],
+  "adjustments": [],
+  "items": [
+    {
+      "key": "immortal-shieldbow",
+      "name": "Immortal Shieldbow",
+      "type": "buff",
+      "summary": "Life Line's shield goes to 380 - 700 for melee and 320 - 550 for ranged champions.",
+      "image": "items/immortal-shieldbow.png"
+    },
+    {
+      "key": "berserkers-greaves",
+      "name": "Berserker's Greaves",
+      "type": "nerf",
+      "summary": "Berserker's Greaves give 30% attack speed and Blessed Blade only heals 5 per attack.",
+      "image": "items/berserkers-greaves.webp"
+    },
+    {
+      "key": "gunmetal-greaves",
+      "name": "Gunmetal Greaves",
+      "type": "nerf",
+      "summary": "Gunmetal Greaves give 45% attack speed and Blessed Blade only heals 5 per attack.",
+      "image": "items/gunmetal-greaves.png"
+    },
+    {
+      "key": "guinsoos-rageblade",
+      "name": "Guinsoo's Rageblade",
+      "type": "nerf",
+      "summary": "Guinsoo's Rageblade gives 25% attack speed.",
+      "image": "items/guinsoos-rageblade.webp"
+    },
+    {
+      "key": "ardent-censer",
+      "name": "Ardent Censer",
+      "type": "nerf",
+      "summary": "Ardent Censer's Censer effect grants 25% attack speed.",
+      "image": "items/ardent-censer.webp"
+    },
+    {
+      "key": "harmonic-echo",
+      "name": "Harmonic Echo",
+      "type": "nerf",
+      "summary": "Harmonic Echo only gives 25 ability power.",
+      "image": "items/harmonic-echo.webp"
+    }
+  ],
+  "effects": [
+    {
+      "key": "garen",
+      "name": "Garen",
+      "type": "buff",
+      "wrBefore": 49.35,
+      "wrAfter": 51.47,
+      "wrDelta": 2.12,
+      "days": 5,
+      "pickBefore": 11.56,
+      "pickAfter": 13.05,
+      "pickDelta": 1.49,
+      "palette": [
+        "#fe948a",
+        "#3e7eff"
+      ]
+    },
+    {
+      "key": "vayne",
+      "name": "Vayne",
+      "type": "buff",
+      "wrBefore": 47.88,
+      "wrAfter": 49.17,
+      "wrDelta": 1.29,
+      "days": 5,
+      "pickBefore": 5.46,
+      "pickAfter": 6.71,
+      "pickDelta": 1.25,
+      "palette": [
+        "#ee65c9",
+        "#5f8fff"
+      ]
+    },
+    {
+      "key": "irelia",
+      "name": "Irelia",
+      "type": "buff",
+      "wrBefore": 45.37,
+      "wrAfter": 46.63,
+      "wrDelta": 1.26,
+      "days": 5,
+      "pickBefore": 1.08,
+      "pickAfter": 2.1,
+      "pickDelta": 1.02,
+      "palette": [
+        "#ff8791",
+        "#a388f1"
+      ]
+    },
+    {
+      "key": "sylas",
+      "name": "Sylas",
+      "type": "buff",
+      "wrBefore": 45.85,
+      "wrAfter": 46.6,
+      "wrDelta": 0.75,
+      "days": 5,
+      "pickBefore": 7.28,
+      "pickAfter": 7.3,
+      "pickDelta": 0.02,
+      "palette": [
+        "#a09be0",
         "#d795b0"
       ]
     },
     {
-      "key": "yasuo",
-      "name": "Yasuo",
-      "type": "buff",
-      "wrBefore": 47.4,
-      "wrAfter": 48.76,
-      "wrDelta": 1.36,
-      "days": 10,
-      "pickBefore": 7.72,
-      "pickAfter": 10.29,
-      "pickDelta": 2.57,
+      "key": "aurora",
+      "name": "Aurora",
+      "type": "adjust",
+      "wrBefore": 50.95,
+      "wrAfter": 50.31,
+      "wrDelta": -0.64,
+      "days": 5,
+      "pickBefore": 4.4,
+      "pickAfter": 3.49,
+      "pickDelta": -0.91,
       "palette": [
-        "#56acff",
-        "#dd90b0"
+        "#ff7663",
+        "#b879eb"
       ]
     },
     {
-      "key": "akshan",
-      "name": "Akshan",
-      "type": "buff",
-      "wrBefore": 49,
-      "wrAfter": 47.72,
-      "wrDelta": -1.28,
-      "days": 10,
-      "pickBefore": 1.05,
-      "pickAfter": 1.21,
-      "pickDelta": 0.16,
-      "palette": [
-        "#ffaa61",
-        "#93b2d7"
-      ]
-    },
-    {
-      "key": "shen",
-      "name": "Shen",
+      "key": "smolder",
+      "name": "Smolder",
       "type": "nerf",
-      "wrBefore": 55.26,
-      "wrAfter": 54.24,
-      "wrDelta": -1.02,
-      "days": 10,
-      "pickBefore": 2.63,
-      "pickAfter": 1.92,
-      "pickDelta": -0.71,
+      "wrBefore": 53.05,
+      "wrAfter": 52.64,
+      "wrDelta": -0.41,
+      "days": 5,
+      "pickBefore": 10.91,
+      "pickAfter": 7.91,
+      "pickDelta": -3,
       "palette": [
-        "#7e70ff",
-        "#7e8bff"
-      ]
-    },
-    {
-      "key": "lucian",
-      "name": "Lucian",
-      "type": "buff",
-      "wrBefore": 46.89,
-      "wrAfter": 47.77,
-      "wrDelta": 0.88,
-      "days": 10,
-      "pickBefore": 3.6,
-      "pickAfter": 8.49,
-      "pickDelta": 4.89,
-      "palette": [
-        "#ff9389",
-        "#7babf6"
-      ]
-    },
-    {
-      "key": "rumble",
-      "name": "Rumble",
-      "type": "buff",
-      "wrBefore": 48.91,
-      "wrAfter": 49.44,
-      "wrDelta": 0.53,
-      "days": 10,
-      "pickBefore": 2.03,
-      "pickAfter": 3.09,
-      "pickDelta": 1.06,
-      "palette": [
-        "#ff986e",
-        "#a48eea"
-      ]
-    },
-    {
-      "key": "kalista",
-      "name": "Kalista",
-      "type": "nerf",
-      "wrBefore": 50.73,
-      "wrAfter": 50.26,
-      "wrDelta": -0.47,
-      "days": 10,
-      "pickBefore": 7.06,
-      "pickAfter": 6.42,
-      "pickDelta": -0.64,
-      "palette": [
-        "#37daff",
-        "#cfa5a9"
-      ]
-    },
-    {
-      "key": "graves",
-      "name": "Graves",
-      "type": "buff",
-      "wrBefore": 47.68,
-      "wrAfter": 47.87,
-      "wrDelta": 0.19,
-      "days": 10,
-      "pickBefore": 7.26,
-      "pickAfter": 9.58,
-      "pickDelta": 2.32,
-      "palette": [
-        "#ff8b7b",
-        "#93b9d1"
+        "#ff7c6d",
+        "#89a0f3"
       ]
     }
   ]

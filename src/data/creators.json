@@ -77,7 +77,8 @@
       "contact": null,
       "note": null,
       "champions": [
-        "ekko"
+        "ekko",
+        "renekton"
       ]
     },
     "https://www.youtube.com/channel/UCkMQiW_cWYX3g6A0B5Mxoag": {
@@ -89,7 +90,8 @@
       "note": null,
       "champions": [
         "amumu",
-        "ashe"
+        "ashe",
+        "annie"
       ]
     },
     "https://www.youtube.com/channel/UCg19EDNLIUCLCZ4IVoJTajA": {
@@ -457,7 +459,8 @@
       "note": null,
       "champions": [
         "nocturne",
-        "syndra"
+        "syndra",
+        "garen"
       ]
     },
     "https://www.youtube.com/channel/UCAXndbK-XYdvkDOYOlBjgWQ": {
@@ -534,7 +537,30 @@
       "contact": null,
       "note": null,
       "champions": [
-        "irelia"
+        "irelia",
+        "soraka"
+      ]
+    },
+    "https://www.youtube.com/channel/UC4E3m809PPsFa_EXf2ihuCg": {
+      "creator": "YO en WILD RIFT",
+      "status": "pending",
+      "notifiedAt": null,
+      "answeredAt": null,
+      "contact": null,
+      "note": null,
+      "champions": [
+        "ksant"
+      ]
+    },
+    "https://www.youtube.com/channel/UC5-o3pCyKZgH65lBx_ItLxA": {
+      "creator": "SierraWithLove",
+      "status": "pending",
+      "notifiedAt": null,
+      "answeredAt": null,
+      "contact": null,
+      "note": null,
+      "champions": [
+        "janna"
       ]
     }
   }
