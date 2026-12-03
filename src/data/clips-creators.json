@@ -478,21 +478,6 @@
       "motion": 1.38
     }
   },
-  "smolder": {
-    "src": "clips/smolder-creator.mp4",
-    "creator": "Dorans",
-    "channel": "https://www.youtube.com/channel/UCBAXyWN-4TxKFdRkrRwvCHw",
-    "url": "https://www.youtube.com/watch?v=4CeK089Lhrc",
-    "title": "Full AP Smolder.exe | Wild Rift",
-    "kind": "search",
-    "start": 54,
-    "duration": 7,
-    "source": "1920x1080",
-    "checks": {
-      "wildRift": "title",
-      "motion": 5.78
-    }
-  },
   "nocturne": {
     "src": "clips/nocturne-creator.mp4",
     "creator": "OUTSIDER WR",
@@ -761,6 +746,21 @@
     "checks": {
       "wildRift": "tags",
       "motion": 5.26
+    }
+  },
+  "smolder": {
+    "src": "clips/smolder-creator.mp4",
+    "creator": "SharpWR",
+    "channel": "https://www.youtube.com/channel/UCC1esXn3dfnfiluJ_nVVu2Q",
+    "url": "https://www.youtube.com/watch?v=4YKHVdUFgXo",
+    "title": "3 Tanks on the Enemy Team = Free Win With Smolder | Wild Rift Smolder Gameplay",
+    "kind": "search",
+    "start": 447.9,
+    "duration": 7,
+    "source": "1920x1080",
+    "checks": {
+      "wildRift": "title",
+      "motion": 3.98
     }
   }
 }

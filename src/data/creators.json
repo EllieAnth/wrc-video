@@ -562,6 +562,17 @@
       "champions": [
         "janna"
       ]
+    },
+    "https://www.youtube.com/channel/UCC1esXn3dfnfiluJ_nVVu2Q": {
+      "creator": "SharpWR",
+      "status": "pending",
+      "notifiedAt": null,
+      "answeredAt": null,
+      "contact": null,
+      "note": null,
+      "champions": [
+        "smolder"
+      ]
     }
   }
 }
