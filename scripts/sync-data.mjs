@@ -58,10 +58,23 @@ const champ = (role, key, name) => {
   return { key, name: name || b?.name || nameFor(key), role: role.toUpperCase(), winRate: b?.breakdown?.winRate ?? null, pickRate: b?.breakdown?.pickRate ?? null, banRate: b?.breakdown?.banRate ?? null, score: b?.score ?? 0, tier: b?.computedTier ?? null, palette: paletteFor(key), spark: sparkFor(key, role.toUpperCase()) };
 };
 
+// Sous-titre à l'écran : les phrases de la tier list gardent les chiffres du jour où le palier a été posé (Hwei
+// « 56.7% » sous une carte à 52.6 %, Meta Movers du 30/11). La carte porte déjà le win rate à jour : toute phrase qui
+// cite un pourcentage est écartée, et on ne garde que des phrases entières (150 caractères au plus à l'écran).
+function screenReason(text, max = 150) {
+  let out = '';
+  for (const s of String(text || '').split(/(?<=[.!?])\s+/).filter((x) => x && !x.includes('%'))) {
+    const next = out ? `${out} ${s}` : s;
+    if (next.length > max) { if (!out) out = s; break; } // première phrase trop longue : la composition la coupe
+    out = next;
+  }
+  return out || null;
+}
+
 // ── 1. Meta Movers (tier list hebdo) ──────────────────────────────────────────
 const roles = ROLES.map((role) => {
   const t = lanes[role];
-  const splus = (t.tiers.S_PLUS || []).map((c) => ({ ...champ(role, norm(c.name), c.name), reason: c.reason?.en || null }));
+  const splus = (t.tiers.S_PLUS || []).map((c) => ({ ...champ(role, norm(c.name), c.name), reason: screenReason(c.reason?.en) }));
   const spotlight = [...splus].sort((a, b) => b.score - a.score)[0]?.key ?? null;
   return { role: role.toUpperCase(), spotlight, splus };
 });
