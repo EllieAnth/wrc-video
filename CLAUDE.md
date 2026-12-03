@@ -111,7 +111,8 @@ sur lui (retour d'Anthony, 2026-10-15). Changer le cadrage = re-rendre ; changer
 un clip n'est retenu que s'il passe les trois : (1) « Wild Rift » (ou wildrift, LoL mobile, 英雄联盟手游…) dans le
 **titre, les tags ou le nom de la chaîne** — la description seule ne compte pas ; (2) le champion nommé dans le titre
 ou les tags ; (3) du mouvement : médiane YDIF ≥ 0,8 (`--min-motion`, carte figée ≈ 0,1, jeu ≥ 1). Titres guide /
-build / tier list / trailer / skin spotlight écartés. Un refus automatique entre dans `clips-rejected.json` ; le
+tier list / trailer / skin spotlight écartés (« build » ne l'est plus depuis le 03/12 ; recherche jusqu'à 25 min ;
+`--champ=<k> --url=<vidéo> [--start=<s>]` pour un lien donné à la main). Un refus automatique entre dans `clips-rejected.json` ; le
 résultat (`checks`) est stocké dans `clips-creators.json`, un clip sans `checks` repasse les contrôles. Planche
 1 i/s de chaque clip retenu : `out/clips-review/<key>.jpg`. Le log finit par `✓ clip validé pour chaque champion à
 l'écran` ou `⛔ sans clip validé` (vedette, n° 1 de chaque rôle, vedette du patch). **Plus d'aperçu de sort Riot
