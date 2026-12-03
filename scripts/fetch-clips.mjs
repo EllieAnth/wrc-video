@@ -16,6 +16,7 @@
 //   node scripts/fetch-clips.mjs [--replace]                 # champions de tierlist.json + vedette du patch
 //   node scripts/fetch-clips.mjs --reframe                   # ré-encode les clips existants depuis le cache, sans re-télécharger
 //   node scripts/fetch-clips.mjs --champ=yasuo,samira --window=8
+//   node scripts/fetch-clips.mjs --champ=yasuo --url=<vidéo> [--start=<s>]   # vidéo choisie à la main : ni filtre de titre ni de durée
 //   node scripts/fetch-clips.mjs --prune-missing             # CI : retire les entrées sans fichier (repli splash)
 // Sorties : public/clips/<key>-creator.mp4 (gitignoré) + src/data/clips-creators.json (versionné).
 import { execFileSync, spawnSync } from 'node:child_process';
@@ -44,6 +45,12 @@ function patchHeadline() { // vedette du format patch : l'effet mesuré le plus 
   const p = JSON.parse(fs.readFileSync(f, 'utf8')); const top = [...(p.effects || [])].sort((a, b) => Math.abs(b.wrDelta) - Math.abs(a.wrDelta))[0];
   return top ? [top.key] : [];
 }
+
+// --url : la vidéo vient d'un humain (le filtre « build » et la limite de 15 min écartaient les bonnes, 03/12).
+// Le clip reste non vérifié tant qu'il n'est pas dans clips-verified.json.
+const MANUAL = process.argv.find((a) => a.startsWith('--url='))?.slice(6);
+const START = arg('start') === undefined ? null : Number(arg('start'));
+if (MANUAL && (!arg('champ') || wanted.length !== 1)) { console.error('--url exige un seul --champ'); process.exit(1); }
 
 const OUT_DIR = path.join(ROOT, 'public/clips');
 const DATA = path.join(ROOT, 'src/data/clips-creators.json');
@@ -216,6 +223,7 @@ for (const key of (REFRAME && !arg('champ') ? Object.keys(data) : wanted)) {
     console.log(err ? `! ${key} : ${err}` : `↻ ${key} (${data[key].creator}) ${data[key].source}`);
     continue;
   }
+  if (MANUAL) { delete data[key]; if (fs.existsSync(out)) fs.unlinkSync(out); }
   if (REPLACE && data[key]) {
     rejected[key] = [...new Set([...(rejected[key] || []), ytId(data[key].url)].filter(Boolean))];
     fs.writeFileSync(REJECTED, JSON.stringify(rejected, null, 2) + '\n');
@@ -232,15 +240,15 @@ for (const key of (REFRAME && !arg('champ') ? Object.keys(data) : wanted)) {
   if (fs.existsSync(out) && data[key]) { console.log(`= ${key} (${data[key].creator})`); continue; }
   const banned = new Set(rejected[key] || []);
   let done = false;
-  for (const c of candidates(key)) {
-    if (banned.has(ytId(c.url))) continue;
+  for (const c of MANUAL ? [{ url: MANUAL, kind: 'manual' }] : candidates(key)) {
+    if (!MANUAL && banned.has(ytId(c.url))) continue;
     if (c.duration && c.duration > 1500) continue; // > 25 min : trop long à sonder
     const d = probe(c.url);
-    if (!d || !d.duration || d.duration > 1500) continue;
+    if (!d || !d.duration || (!MANUAL && d.duration > 1500)) continue;
     if (refused(d.channel)) continue; // créateur qui a refusé (src/data/creators.json)
-    const why = metaProblem(key, d);
+    const why = MANUAL ? null : metaProblem(key, d);
     if (why) { reject(key, d.url, why); continue; }
-    const start = d.duration <= WINDOW + 1 ? 0 : loudestWindow(d.audio, d.duration);
+    const start = MANUAL && START !== null ? START : d.duration <= WINDOW + 1 ? 0 : loudestWindow(d.audio, d.duration);
     const len = Math.min(WINDOW, d.duration - start);
     const seg = downloadSegment(d.id, c.url, start, len);
     if (!seg) continue;
