@@ -747,5 +747,20 @@
       "wildRift": "title",
       "motion": 3.98
     }
+  },
+  "mordekaiser": {
+    "src": "clips/mordekaiser-creator.mp4",
+    "creator": "Renasus",
+    "channel": "https://www.youtube.com/channel/UCic_1FXPZw1FEdWvNdu_zNA",
+    "url": "https://www.youtube.com/watch?v=IrdN2yTvvXA",
+    "title": "Nobody Knows This MORDEKAISER Build - Wild Rift",
+    "kind": "manual",
+    "start": 691.2,
+    "duration": 7,
+    "source": "1920x1080",
+    "checks": {
+      "wildRift": "title",
+      "motion": 3.66
+    }
   }
 }

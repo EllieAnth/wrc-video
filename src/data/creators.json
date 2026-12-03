@@ -573,6 +573,17 @@
       "champions": [
         "smolder"
       ]
+    },
+    "https://www.youtube.com/channel/UCic_1FXPZw1FEdWvNdu_zNA": {
+      "creator": "Renasus",
+      "status": "pending",
+      "notifiedAt": null,
+      "answeredAt": null,
+      "contact": null,
+      "note": null,
+      "champions": [
+        "mordekaiser"
+      ]
     }
   }
 }
