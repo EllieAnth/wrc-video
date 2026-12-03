@@ -1,4 +1,12 @@
 {
   "_doc": "Clips VÉRIFIÉS par Anthony : le champion nommé est celui qui est JOUÉ dans l'extrait. Fermé par défaut (03/12 : « Smolder » montrait Akali, « Mordekaiser » montrait Yone dans son ultime) : sans entrée ici, la composition affiche le splash et le rendu CI retire le clip du manifeste publié (aucun crédit). Aucun script n'écrit ce fichier. Entrée : \"<champion>\": { \"url\": …, \"start\": …, \"by\": …, \"at\": \"AAAA-MM-JJ\", \"evidence\": … } ; url et start doivent égaler ceux de clips-creators.json (un clip remplacé redevient non vérifié).",
-  "clips": {}
+  "clips": {
+    "braum": {
+      "url": "https://www.youtube.com/watch?v=ILGwRzGzq28",
+      "start": 9.2,
+      "by": "Anthony",
+      "at": "2026-12-03",
+      "evidence": "planche 1 image/s du clip entier, jugée en session : « braum ok »"
+    }
+  }
 }
