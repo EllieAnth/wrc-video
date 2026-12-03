@@ -83,6 +83,13 @@ pour sa scène se raccourcit dans `voice.ts`, on n'allonge pas la scène pour el
 
 ## Clips de créateurs (décision d'Anthony, 2026-10-15, précisée le 2026-10-27 puis le 2026-10-29)
 
+**⛔ Fermé par défaut (2026-12-03)** : un clip n'est montré et crédité que s'il a une entrée dans
+`src/data/clips-verified.json` (url + instant exacts, qui, quand, preuve) ; sinon splash. Les contrôles automatiques
+ci-dessous lisent titre, tags et mouvement, **jamais le champion à l'écran** : « Smolder » a montré Akali, « Mordekaiser »
+a montré Yone pris dans son ultime. **Un coup d'œil d'une session ne vaut pas vérification** (il a laissé passer les
+deux) : seul Anthony vérifie, tant qu'un contrôle automatique n'a pas été mesuré. Le champion doit être celui qui est
+**joué** dans l'extrait, pas seulement visible ou nommé dans le titre.
+
 **Accord tacite** (29/10, remplace « réputé d'accord une fois prévenu » du 27/10) : on publie, on prévient le
 créateur ensuite, on le **retire s'il refuse** (« de la pub gratuite, accepté à 99 % »). On reprend des
 extraits de ses vidéos pour illustrer un champion, **à condition d'afficher le nom de la chaîne en

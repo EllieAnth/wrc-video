@@ -29,21 +29,6 @@
       "motion": 4.4
     }
   },
-  "mordekaiser": {
-    "src": "clips/mordekaiser-creator.mp4",
-    "creator": "HellsDevil",
-    "channel": "https://www.youtube.com/channel/UCVl23bJtVvs5LZjrzamIbpQ",
-    "url": "https://www.youtube.com/watch?v=V8WjqYm5oL8",
-    "title": "Out Of Bounds In Mordekaiser Ult???",
-    "kind": "guide",
-    "start": 1.6,
-    "duration": 7,
-    "source": "1080x1920",
-    "checks": {
-      "wildRift": "tags",
-      "motion": 5.45
-    }
-  },
   "teemo": {
     "src": "clips/teemo-creator.mp4",
     "creator": "Kokotti",

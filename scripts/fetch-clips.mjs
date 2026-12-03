@@ -260,8 +260,15 @@ for (const key of (REFRAME && !arg('champ') ? Object.keys(data) : wanted)) {
 const onScreen = [...new Set([tl.hero, ...tl.roles.map((r) => r.spotlight).filter(Boolean), ...patchHeadline()])];
 const bare = onScreen.filter((k) => !data[k]);
 if (bare.length && !PRUNE) console.warn(`⛔ sans clip validé (repli splash) : ${bare.join(', ')} — relancer --champ=${bare.join(',')} ou chercher à la main`);
-else if (!PRUNE) console.log(`✓ clip validé pour chaque champion à l'écran : ${onScreen.join(', ')} — planches dans out/clips-review/`);
+else if (!PRUNE) console.log(`clip téléchargé pour chaque champion à l'écran : ${onScreen.join(', ')} — téléchargé n'est PAS vérifié`);
 if (PRUNE) for (const k of Object.keys(data)) if (!fs.existsSync(path.join(OUT_DIR, `${k}-creator.mp4`))) { delete data[k]; console.log(`- ${k} : fichier absent, repli splash`); }
+// CI : un clip non vérifié n'est pas montré (src/fx/Video.tsx) ; le manifeste publié avec la release ne doit pas
+// le créditer non plus (nexus-core construit « Clips by » depuis ce fichier).
+const proofs = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/clips-verified.json'), 'utf8')).clips;
+const isVerified = (k) => !!(proofs[k] && data[k] && proofs[k].url === data[k].url && proofs[k].start === data[k].start && proofs[k].by && proofs[k].at && proofs[k].evidence);
+if (PRUNE) for (const k of Object.keys(data)) if (!isVerified(k)) { delete data[k]; console.log(`- ${k} : non vérifié, repli splash et aucun crédit`); }
+const unverified = onScreen.filter((k) => data[k] && !isVerified(k));
+if (unverified.length) console.warn(`⛔ NON VÉRIFIÉS, repli splash au rendu : ${unverified.join(', ')} — planches dans out/clips-review/, vérification dans src/data/clips-verified.json`);
 fs.writeFileSync(DATA, JSON.stringify(data, null, 2) + '\n');
 // Registre : toute chaîne utilisée y figure ; une nouvelle entre en `pending` (à prévenir avant les réseaux).
 for (const [k, v] of Object.entries(data)) {

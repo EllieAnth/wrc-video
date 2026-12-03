@@ -4,15 +4,23 @@ import { BODY, C, TITLE } from '../theme';
 import { clamp, ease, ramp, useSpring } from './util';
 import creators from '../data/clips-creators.json';
 import registry from '../data/creators.json';
+import verified from '../data/clips-verified.json';
 
 export type CreatorClip = { src: string; creator: string; channel: string; url: string; title: string; kind: string; start: number; duration: number; source: string };
 const clipAspect = (clip: CreatorClip) => { const [w, h] = clip.source.split('x').map(Number); return w > 0 && h > 0 ? w / h : 16 / 9; };
 // Un créateur qui a REFUSÉ n'apparaît plus, même si clips-creators.json liste encore son clip (repli splash) —
 // registre src/data/creators.json, règle du 27/10 : réputé d'accord une fois prévenu, retiré s'il refuse.
 const REFUSED = new Set(Object.entries(registry.channels as Record<string, { status: string }>).filter(([, c]) => c.status === 'refused').map(([url]) => url));
+// Fermé par défaut (03/12) : un clip sans vérification enregistrée pour CETTE vidéo à CET instant n'est pas montré
+// (src/data/clips-verified.json) — les contrôles automatiques lisent le titre, pas le champion à l'écran.
+type Proof = { url: string; start: number; by: string; at: string; evidence: string };
+const isVerified = (key: string, clip: CreatorClip) => {
+  const p = (verified.clips as Record<string, Proof>)[key];
+  return !!(p && p.url === clip.url && p.start === clip.start && p.by && p.at && p.evidence);
+};
 export const creatorClip = (key: string): CreatorClip | null => {
   const clip = (creators as Record<string, CreatorClip>)[key];
-  return clip && !REFUSED.has(clip.channel) ? clip : null;
+  return clip && !REFUSED.has(clip.channel) && isVerified(key, clip) ? clip : null;
 };
 
 /** Panneau vidéo : la source est l'image ENTIÈRE du créateur (fetch-clips.mjs), `aspect` = son ratio l/h.
