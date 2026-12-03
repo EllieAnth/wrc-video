@@ -81,8 +81,9 @@ const ytId = (url) => (url.match(/(?:shorts\/|v=|youtu\.be\/)([\w-]{11})/) || []
 // clips : carte de build Braum 0,13, Sion 0,05 (plan fixe coupé de deux sauts), tout clip de jeu ≥ 1,0.
 const MIN_MOTION = Number(arg('min-motion', 0.8));
 const WR_RE = /wild\s*rift|wildrift|\blol\s*mobile\b|league of legends mobile|\blolm\b|lol手游|英雄联盟手游|英雄聯盟手遊|와일드\s*리프트|ワイルドリフト/i;
-// Hors sujet même s'il nomme Wild Rift : cartes de build, tier lists, bandes-annonces, autres jeux Riot.
-const OFF_RE = /\b(guide|builds?|tier\s*list|patch\s*notes?|skin\s*(spotlight|preview)|cinematic|trailer|teamfight tactics|tft|2xko|runeterra)\b/i;
+// Hors sujet même s'il nomme Wild Rift : guides, tier lists, bandes-annonces, autres jeux Riot. « build » n'en fait
+// plus partie (03/12) : de vrais matchs le portent au titre, et une carte de build figée tombe sur le seuil de mouvement.
+const OFF_RE = /\b(guide|tier\s*list|patch\s*notes?|skin\s*(spotlight|preview)|cinematic|trailer|teamfight tactics|tft|2xko|runeterra)\b/i;
 const champName = (key) => avatarByNorm.get(key)?.name || key;
 function namesChampion(key, text) {
   const n = norm(champName(key));
@@ -139,13 +140,13 @@ function* candidates(key) {
   }
   // Recherche YouTube : l'index du site date, plusieurs de ses vidéos ont été retirées.
   const name = champName(key);
-  for (const q of [`${name} wild rift pentakill`, `${name} wild rift highlights`, `${name} wild rift gameplay`, `${name} wildrift shorts`, `${name} wild rift montage`]) {
+  for (const q of [`${name} wild rift`, `${name} wild rift pentakill`, `${name} wild rift highlights`, `${name} wild rift gameplay`, `${name} wildrift shorts`, `${name} wild rift montage`]) {
     const r = spawnSync('yt-dlp', ['--no-warnings', '--flat-playlist', '-j', `ytsearch12:${q}`], { encoding: 'utf8', timeout: 60000 });
     const hits = (r.stdout || '').trim().split('\n').filter(Boolean).map((l) => { try { return JSON.parse(l); } catch { return null; } }).filter(Boolean);
     // Shorts et vidéos courtes d'abord (le passage fort est facile à isoler), puis par audience.
     hits.sort((a, b) => ((a.duration || 999) <= 120 ? 0 : 1) - ((b.duration || 999) <= 120 ? 0 : 1) || (b.view_count || 0) - (a.view_count || 0));
     for (const h of hits) {
-      if (!h.duration || h.duration > 900) continue;
+      if (!h.duration || h.duration > 1500) continue; // même plafond que la sonde (25 min)
       // Pré-filtre gratuit sur le titre seul : le champion doit y être (la recherche YouTube ramène ses voisins).
       if (!namesChampion(key, h.title || '')) continue;
       // …et Wild Rift dans le titre ou la chaîne : sans ça, la recherche ramène surtout du LoL PC (LPL, ARAM Mayhem),
