@@ -1,7 +1,7 @@
 {
  "schema": "wrc.champions-index/1",
- "patch": "7.3b",
- "syncedAt": "2026-10-16",
+ "patch": "7.3g",
+ "syncedAt": "2026-12-04",
  "champions": [
   {
    "slug": "aatrox",
@@ -663,6 +663,15 @@
    "role": "JUNGLE",
    "tier": "S_PLUS",
    "gaps": []
+  },
+  {
+   "slug": "rek-sai",
+   "name": "Rek'Sai",
+   "role": "JUNGLE",
+   "tier": null,
+   "gaps": [
+    "stats"
+   ]
   },
   {
    "slug": "rell",

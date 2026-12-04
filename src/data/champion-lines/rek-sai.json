@@ -1,0 +1,76 @@
+{
+ "schema": "wrc.champion-lines/1",
+ "slug": "rek-sai",
+ "patch": "7.3g",
+ "dataHash": "fcc54abf1ad2",
+ "status": "validated",
+ "writtenAt": "2026-12-04",
+ "writtenBy": "draft-lines.mjs",
+ "reviewedBy": "Opus 5.5, session du 04/12 (sortie de Rek'Sai, lot 1)",
+ "lines": {
+  "tagline": {
+   "text": "Tunneling jungle bruiser",
+   "source": "build.label + spells W/E",
+   "why": "engine build archetype (bruiser) + Burrow / Tunnel kit",
+   "confidence": 0.8
+  },
+  "decision": {
+   "title": {
+    "text": "Bite at full Fury, heal after",
+    "source": "tips[2]",
+    "why": "restates the Fury tip: full before a fight, emptied underground afterwards",
+    "confidence": 0.9
+   },
+   "sub": {
+    "text": "Full Fury turns Furious Bite into true damage; burrow after to heal.",
+    "source": "tips[2] + spells E/P",
+    "why": "synthesizes the Fury tip with the E and passive descriptions",
+    "confidence": 0.8
+   },
+   "spell": "E"
+  },
+  "execution": {
+   "why": {
+    "text": "Tunnel in, unburrow under the target to knock it up, then Queen's Wrath.",
+    "source": "combos[0].tip",
+    "why": "restates the Burrowed gank combo tip",
+    "confidence": 0.9
+   },
+   "spell": "W"
+  },
+  "plan": {
+   "early": {
+    "text": "Level 3: gank through a tunnel",
+    "source": "gamePlan.early",
+    "why": "first spike of the game plan",
+    "confidence": 0.9
+   },
+   "mid": {
+    "text": "Track their jungler by tremor sense",
+    "source": "gamePlan.mid",
+    "why": "mid game plan, shortened",
+    "confidence": 0.9
+   },
+   "late": {
+    "text": "Hold full-Fury Bite for objectives",
+    "source": "gamePlan.late",
+    "why": "late plan: true-damage Bite secures dragon or Baron",
+    "confidence": 0.9
+   }
+  },
+  "matchup": {
+   "vs": "lillia",
+   "line": {
+    "text": "Unburrow is your only CC: if Lillia dodges it, she outruns the fight.",
+    "source": "matchups.hard[0] (lillia)",
+    "why": "rewrites the ledger key interaction",
+    "confidence": 0.9
+   }
+  },
+  "combo": {
+   "name": "Burrowed gank",
+   "inputs": "W (burrowed) → E (tunnel) → W (unburrow) → Q → AA → E",
+   "source": "combos[0]"
+  }
+ }
+}
