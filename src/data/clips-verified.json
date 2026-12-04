@@ -1,5 +1,5 @@
 {
-  "_doc": "Clips VÉRIFIÉS par Anthony : le champion nommé est celui qui est JOUÉ dans l'extrait. Fermé par défaut (03/12 : « Smolder » montrait Akali, « Mordekaiser » montrait Yone dans son ultime) : sans entrée ici, la composition affiche le splash et le rendu CI retire le clip du manifeste publié (aucun crédit). Aucun script n'écrit ce fichier. Entrée : \"<champion>\": { \"url\": …, \"start\": …, \"by\": …, \"at\": \"AAAA-MM-JJ\", \"evidence\": … } ; url et start doivent égaler ceux de clips-creators.json (un clip remplacé redevient non vérifié).",
+  "_doc": "Clips VÉRIFIÉS (par Anthony, ou depuis le 04/12 par une session Claude sur un signal lu à l'écran, nommé dans evidence) : le champion nommé est celui qui est JOUÉ dans l'extrait. Fermé par défaut (03/12 : « Smolder » montrait Akali, « Mordekaiser » montrait Yone dans son ultime) : sans entrée ici, la composition affiche le splash et le rendu CI retire le clip du manifeste publié (aucun crédit). Aucun script n'écrit ce fichier. Entrée : \"<champion>\": { \"url\": …, \"start\": …, \"by\": …, \"at\": \"AAAA-MM-JJ\", \"evidence\": … } ; url et start doivent égaler ceux de clips-creators.json (un clip remplacé redevient non vérifié).",
   "clips": {
     "braum": {
       "url": "https://www.youtube.com/watch?v=ILGwRzGzq28",

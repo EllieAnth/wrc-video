@@ -86,9 +86,11 @@ pour sa scène se raccourcit dans `voice.ts`, on n'allonge pas la scène pour el
 **⛔ Fermé par défaut (2026-12-03)** : un clip n'est montré et crédité que s'il a une entrée dans
 `src/data/clips-verified.json` (url + instant exacts, qui, quand, preuve) ; sinon splash. Les contrôles automatiques
 ci-dessous lisent titre, tags et mouvement, **jamais le champion à l'écran** : « Smolder » a montré Akali, « Mordekaiser »
-a montré Yone pris dans son ultime. **Un coup d'œil d'une session ne vaut pas vérification** (il a laissé passer les
-deux) : seul Anthony vérifie, tant qu'un contrôle automatique n'a pas été mesuré. Le champion doit être celui qui est
-**joué** dans l'extrait, pas seulement visible ou nommé dans le titre.
+a montré Yone pris dans son ultime. **Qui valide (Anthony, 04/12 : « je te fais confiance pour les clips, si ce n'est pas bon je te le signale »)** :
+une session Claude signe à sa place, sans rien lui demander. Un coup d'œil ne suffit pas (il a laissé passer les deux) :
+`evidence` nomme un **signal lu à l'écran** qui désigne le champion joué (nom du sort dans la barre d'incantation, portrait
+du HUD, nom du joueur égal à la chaîne). Pas de signal = illustration ou `--replace`. Le champion doit être **joué** dans
+l'extrait, pas seulement visible ou nommé dans le titre. Un clip qu'Anthony signale faux est remplacé.
 
 **Accord tacite** (29/10, remplace « réputé d'accord une fois prévenu » du 27/10) : on publie, on prévient le
 créateur ensuite, on le **retire s'il refuse** (« de la pub gratuite, accepté à 99 % »). On reprend des
