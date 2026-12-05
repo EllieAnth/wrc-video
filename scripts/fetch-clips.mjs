@@ -22,6 +22,7 @@
 import { execFileSync, spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
+import { describe, identify } from './clip-identity.mjs';
 
 const arg = (n, d) => { const h = process.argv.find((a) => a.startsWith(`--${n}=`)); return h ? h.split('=')[1] : d; };
 const NEXUS = path.resolve(arg('nexus', '../nexus-core'));
@@ -212,6 +213,17 @@ function encode(seg, start, len, out) {
   return r.status === 0 ? null : r.stderr.slice(0, 200);
 }
 
+// Contrôle du champion JOUÉ (scripts/clip-identity.mjs, barre d'incantation lue à l'écran) sur les champions qui occupent
+// l'écran (vedette, n° 1 de chaque rôle, vedette du patch) : ≈ 30 s par clip. `reject` (un autre champion est joué) écarte
+// le clip ; `accept` et `doubt` le gardent NON VÉRIFIÉ — seul clips-verified.json, écrit par une session, l'ouvre ; le
+// signal trouvé est stocké (`identity`) pour qu'elle puisse le citer. Toute erreur du contrôle = doubt (échec fermé).
+const onScreen = [...new Set([tl.hero, ...tl.roles.map((r) => r.spotlight).filter(Boolean), ...patchHeadline()])];
+function identityCheck(key, file) {
+  if (!onScreen.includes(key)) return null;
+  let r; try { r = identify(key, file); } catch (e) { r = { verdict: 'doubt', signals: [], error: String(e.message || e) }; }
+  return { verdict: r.verdict, evidence: describe(r), ...(r.error ? { error: true } : {}) }; // une erreur n'est pas stockée : refait au passage suivant
+}
+
 const dims = (file) => { const r = spawnSync('ffprobe', ['-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height', '-of', 'csv=p=0', file], { encoding: 'utf8' }); return (r.stdout || '').trim().replace(',', 'x') || '?'; };
 
 for (const key of (REFRAME && !arg('champ') ? Object.keys(data) : wanted)) {
@@ -238,6 +250,11 @@ for (const key of (REFRAME && !arg('champ') ? Object.keys(data) : wanted)) {
     if (why) { reject(key, data[key].url, why); delete data[key]; fs.unlinkSync(out); }
     else { data[key].checks = { wildRift: wrSource(meta), motion: mv }; reviewSheet(key, out); }
   }
+  if (fs.existsSync(out) && data[key] && !PRUNE && !data[key].identity) {
+    const id = identityCheck(key, out);
+    if (id?.verdict === 'reject') { reject(key, data[key].url, `autre champion joué : ${id.evidence}`); delete data[key]; fs.unlinkSync(out); }
+    else if (id) { if (!id.error) data[key].identity = id; console.log(`  ${key} : contrôle du champion → ${id.verdict} (${id.evidence})`); }
+  }
   if (fs.existsSync(out) && data[key]) { console.log(`= ${key} (${data[key].creator})`); continue; }
   const banned = new Set(rejected[key] || []);
   let done = false;
@@ -257,16 +274,17 @@ for (const key of (REFRAME && !arg('champ') ? Object.keys(data) : wanted)) {
     if (err) { console.warn(`! ffmpeg ${key}: ${err}`); continue; }
     const mv = motion(out);
     if (mv < MIN_MOTION) { reject(key, d.url, `image figée (mouvement ${mv} < ${MIN_MOTION})`); fs.unlinkSync(out); continue; }
-    data[key] = { src: `clips/${key}-creator.mp4`, creator: d.creator, channel: d.channel, url: d.url, title: d.title, kind: c.kind, start: Math.round(start * 10) / 10, duration: Math.round(len * 10) / 10, source: dims(out), checks: { wildRift: wrSource(d), motion: mv } };
+    const id = identityCheck(key, out);
+    if (id?.verdict === 'reject') { reject(key, d.url, `autre champion joué : ${id.evidence}`); fs.unlinkSync(out); continue; }
+    data[key] = { src: `clips/${key}-creator.mp4`, creator: d.creator, channel: d.channel, url: d.url, title: d.title, kind: c.kind, start: Math.round(start * 10) / 10, duration: Math.round(len * 10) / 10, source: dims(out), checks: { wildRift: wrSource(d), motion: mv }, ...(id && !id.error ? { identity: id } : {}) };
     reviewSheet(key, out);
-    console.log(`+ ${key} ← ${d.creator} · ${c.kind} · ${start.toFixed(1)}s · Wild Rift (${wrSource(d)}) · mouvement ${mv}`);
+    console.log(`+ ${key} ← ${d.creator} · ${c.kind} · ${start.toFixed(1)}s · Wild Rift (${wrSource(d)}) · mouvement ${mv}${id ? ` · champion ${id.verdict} (${id.evidence})` : ''}`);
     done = true; break;
   }
   if (!done) console.warn(`! ${key} : aucun clip utilisable`);
 }
 // Champions qui OCCUPENT l'écran (vedette, n° 1 de chaque rôle, vedette du patch) : sans clip, ils passent en splash.
 // Le dire en tête de log plutôt que le découvrir à la publication.
-const onScreen = [...new Set([tl.hero, ...tl.roles.map((r) => r.spotlight).filter(Boolean), ...patchHeadline()])];
 const bare = onScreen.filter((k) => !data[k]);
 if (bare.length && !PRUNE) console.warn(`⛔ sans clip validé (repli splash) : ${bare.join(', ')} — relancer --champ=${bare.join(',')} ou chercher à la main`);
 else if (!PRUNE) console.log(`clip téléchargé pour chaque champion à l'écran : ${onScreen.join(', ')} — téléchargé n'est PAS vérifié`);

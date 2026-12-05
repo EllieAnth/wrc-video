@@ -123,6 +123,21 @@ yt-dlp viennent d'une version périmée : `brew upgrade yt-dlp` (2026.03 → 202
 Chaînes exclues : Riot / Wild Rift officiel. Anthony juge les clips et demande des remplacements :
 `--champ=<key> --replace` refait le choix. Repli automatique si aucun clip : splash en Ken Burns.
 
+**Contrôle du champion joué (05/12, `scripts/clip-identity.mjs`, 0 IA)** : lit la **barre d'incantation** (nom du sort
+centré au-dessus d'une barre à deux bords, seul texte lié au joueur qui tient la manette) par tesseract `eng` + `chi_sim`
+(modèle dans `~/Library/Application Support/wrc-video/tessdata`, tessdata_fast ; absent → chinois ignoré) et la compare
+aux noms de sorts de nexus-core (`champion-abilities.json` EN, `cn-library/heroes` CN). Verdicts : `reject` (sort d'un
+AUTRE champion : le joueur est quelqu'un d'autre ; prime sur tout), `accept` (sort du champion seulement), `doubt` (rien
+de lisible : spectateur, replay, joueur mort, erreur). `fetch-clips.mjs` l'applique aux champions à l'écran (≈ 30 s par
+clip) : `reject` écarte le clip, le reste garde le clip **non vérifié** avec `identity` dans `clips-creators.json` (une
+erreur n'est pas stockée, refaite au passage suivant). **Il ne signe jamais** : une session peut citer son signal dans
+`evidence` après l'avoir vu. Banc : `node scripts/clip-identity.mjs --bench` (manifeste `scripts/clip-identity.bench.json`,
+fichiers sur le T7 `clips-labeled/`, exit 1 si un faux est accepté ou un vrai rejeté). Mesuré le 05/12 : 0 faux accepté
+sur 5 (Akali, Yone, Fizz, mème, joué contre), mais le rappel est bas (≈ 1 vrai sur 2 en `doubt` : Mordekaiser, Hwei,
+Rammus spectateur) ; faux rejets corrigés : statut « Charmed » sur une barre de vie (noms FR retirés, largeur minimale de
+barre), annonce « Rampage! » (liste `STOP`, trouvée sur le témoin Ezreal : le témoin n'est donc plus tout à fait neuf). Après
+correction : 0 faux accepté, 0 vrai rejeté, 7 vrais sur 18 en `accept`. Un rejet faux = ajouter le texte à `STOP`, rejouer le banc.
+
 ## Droits
 
 - Riot (« Legal Jibber Jabber ») : organique seulement, jamais de pub payante ; la mention fan-content

@@ -671,6 +671,10 @@
     "checks": {
       "wildRift": "tags",
       "motion": 5.26
+    },
+    "identity": {
+      "verdict": "accept",
+      "evidence": "barre « Demacian Justice » (garen Demacian Justice) à 6.5 s"
     }
   },
   "smolder": {

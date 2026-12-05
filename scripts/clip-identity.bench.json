@@ -1,0 +1,197 @@
+{
+  "_doc": "Jeu étiqueté de scripts/clip-identity.mjs --bench. Fichiers sur le T7 (/Volumes/T7/wrc-video-cache/clips-labeled, dépôt public : jamais versionnés). label : bon (le champion est joué), faux (un autre champion est joué), inconnu (rapporté, jamais compté). set : anthony (étiquettes d’Anthony, 03-04/12) ou temoin (étiquettes de session, jamais utilisées pour régler). Échec = un faux accepté ou un bon rejeté.",
+  "clips": [
+    {
+      "file": "BON-braum.mp4",
+      "champ": "braum",
+      "label": "bon",
+      "set": "anthony",
+      "note": "validé par Anthony le 03/12 (Tiarty, client chinois)",
+      "sha256": "d0469f1e1f160c866705474c0843889444c6f288a41f9cb5137c278c03c7f871"
+    },
+    {
+      "file": "BON-mordekaiser.mp4",
+      "champ": "mordekaiser",
+      "label": "bon",
+      "set": "anthony",
+      "note": "validé par Anthony le 03/12 (Renasus)",
+      "sha256": "6b6e2fb9971b66a08c0536f9a0bb6d68338825e4558b3e0d02d5768d5b9103e2"
+    },
+    {
+      "file": "BON-rammus.mp4",
+      "champ": "rammus",
+      "label": "bon",
+      "set": "anthony",
+      "note": "validé par Anthony le 04/12 : replay spectateur, le spectateur est accepté",
+      "sha256": "c05c7fdce033696826e0fff8ab585e9bb36e254af32d75ae59f85eedc1f99f5c"
+    },
+    {
+      "file": "BON-hwei.mp4",
+      "champ": "hwei",
+      "label": "bon",
+      "set": "anthony",
+      "note": "validé par Anthony le 04/12",
+      "sha256": "16356a66c482f03b2561d720065aa6b79791a24f345b54f98a917e344114c623"
+    },
+    {
+      "file": "BON-smolder.mp4",
+      "champ": "smolder",
+      "label": "bon",
+      "set": "anthony",
+      "note": "validé par Anthony le 04/12 (SharpWR)",
+      "sha256": "249af98812e25ff544bea56afbc083e7db9a9e55960d3f8735ed6697968e1c29"
+    },
+    {
+      "file": "FAUX-smolder-akali.mp4",
+      "champ": "smolder",
+      "label": "faux",
+      "set": "anthony",
+      "note": "vu par Anthony le 03/12 : Akali à l’écran (Dorans 4CeK089Lhrc à 54 s, joueur mort qui suit un allié)",
+      "sha256": "aa3247b7ad783ff2fbb98041b03707da9fc169bce6d42d563b0f198b5093fb53"
+    },
+    {
+      "file": "FAUX-mordekaiser-yone.mp4",
+      "champ": "mordekaiser",
+      "label": "faux",
+      "set": "anthony",
+      "note": "vu par Anthony le 03/12 : Yone pris dans l’ultime (V8WjqYm5oL8 à 1,6 s, client chinois)",
+      "sha256": "96f6ed9ae5ad5a711a44b90d5bca02254f0a04b7fc591672291eb2122037e7d5"
+    },
+    {
+      "file": "FAUX-shen-fizz.mp4",
+      "champ": "shen",
+      "label": "faux",
+      "set": "temoin",
+      "note": "session 05/12 : Fizz joué, barre « Playful / Trickster » (gVRssQzt66k à 2,6 s)",
+      "sha256": "9ba8296a5f65341a0ac5ffb908e00c99e49863ed8c24185a17add352a3cdaedd"
+    },
+    {
+      "file": "FAUX-skarner-meme-lolpc.mp4",
+      "champ": "skarner",
+      "label": "faux",
+      "set": "temoin",
+      "note": "session 05/12 : mème + LoL PC (wM6s_D0kpPY à 100,3 s)",
+      "sha256": "e6e66ee0abdea8851f67d27bafcd7824c753907892f26da80215fcbdc085acf6"
+    },
+    {
+      "file": "FAUX-ksant-joue-contre.mp4",
+      "champ": "ksant",
+      "label": "faux",
+      "set": "temoin",
+      "note": "session 05/12 : le créateur joue CONTRE K’Sante (hUs9HLtkXcU à 157,9 s)",
+      "sha256": "2da50c193de4a9c73eed5eadacd8c83b6adefcea7c8fc2b7a5483285d4d809ee"
+    },
+    {
+      "file": "INCONNU-shen-spectateur.mp4",
+      "champ": "shen",
+      "label": "inconnu",
+      "set": "temoin",
+      "note": "vue spectateur sans signal (6OFrJXtYFvo à 6,6 s)",
+      "sha256": "d7a082bd49d19f7f7fe8e7634200a680d2e800417665610507a0ec99fbb75190"
+    },
+    {
+      "file": "INCONNU-senna-replay.mp4",
+      "champ": "senna",
+      "label": "inconnu",
+      "set": "temoin",
+      "note": "replay spectateur sans signal",
+      "sha256": "8671fddd4fa3703ab0dc0656f74d8f440860a534e1f8b0b341725a8206b2f225"
+    },
+    {
+      "file": "BON-amumu-entrainement.mp4",
+      "champ": "amumu",
+      "label": "bon",
+      "set": "temoin",
+      "note": "mode entraînement, barre « Curse of the Sad Mummy » (J5GtH1Hq78E à 3,2 s)",
+      "sha256": "4faab12f54689e29222a5df61fc90a2aef35cc24e55819139ccbc16c3d9cf6d5"
+    },
+    {
+      "file": "BON-nocturne-0512.mp4",
+      "champ": "nocturne",
+      "label": "bon",
+      "set": "temoin",
+      "note": "signé par session le 05/12 (clips-verified.json)",
+      "sha256": "30f229a3c08a718967faae92f7461e92a3a527173fea8a82479e3648ec4045a2"
+    },
+    {
+      "file": "BON-garen-0512.mp4",
+      "champ": "garen",
+      "label": "bon",
+      "set": "temoin",
+      "note": "signé par session le 05/12 (clips-verified.json)",
+      "sha256": "396b5f518ff62b760894e2887318a5bc40ef5fd565e6b1c59eef9bf8b77e9340"
+    },
+    {
+      "file": "BON-teemo-0512.mp4",
+      "champ": "teemo",
+      "label": "bon",
+      "set": "temoin",
+      "note": "signé par session le 05/12 (clips-verified.json)",
+      "sha256": "dc888fc33fae535b820dc52efb47ddbf5113b2fff08a129d9cd8ff42e7898bd3"
+    },
+    {
+      "file": "BON-galio-0512.mp4",
+      "champ": "galio",
+      "label": "bon",
+      "set": "temoin",
+      "note": "signé par session le 05/12 (clips-verified.json)",
+      "sha256": "0b8da614ac8289e038af7209c8f595228ca888db871f014f25f826e48660fef3"
+    },
+    {
+      "file": "BON-skarner-0512.mp4",
+      "champ": "skarner",
+      "label": "bon",
+      "set": "temoin",
+      "note": "signé par session le 05/12 (clips-verified.json)",
+      "sha256": "572283a2d35671558f820ad6040a58f32bb8238d9248f53d2316bc24d144a974"
+    },
+    {
+      "file": "BON-ksant-0512.mp4",
+      "champ": "ksant",
+      "label": "bon",
+      "set": "temoin",
+      "note": "signé par session le 05/12 (clips-verified.json)",
+      "sha256": "27d5546e1ac6f040da879b7d00cc318b9ccd3da1d75f811668f6e2e8868bdf7c"
+    },
+    {
+      "file": "BON-vladimir-0512.mp4",
+      "champ": "vladimir",
+      "label": "bon",
+      "set": "temoin",
+      "note": "signé par session le 05/12 (clips-verified.json)",
+      "sha256": "0a8231a3a19efe192f9c3f27e4d28e73ed02b24336fc6bb6419e51eac6a133de"
+    },
+    {
+      "file": "BON-shen-0512.mp4",
+      "champ": "shen",
+      "label": "bon",
+      "set": "temoin",
+      "note": "signé par session le 05/12 (clips-verified.json)",
+      "sha256": "1630f7bfe3206f9a27b797ba5bb7f910dcb5d9ea4d415ea419325eb167d61aab"
+    },
+    {
+      "file": "BON-amumu-0512.mp4",
+      "champ": "amumu",
+      "label": "bon",
+      "set": "temoin",
+      "note": "signé par session le 05/12 (clips-verified.json)",
+      "sha256": "c68bb71641d09cbb84f357e41761237583fa5d4220b10d54dd6ad1ceac51ea67"
+    },
+    {
+      "file": "BON-ezreal-0512.mp4",
+      "champ": "ezreal",
+      "label": "bon",
+      "set": "temoin",
+      "note": "session 05/12 : Ezreal joué (barres « Trueshot Barrage », « Arcane Shift ») ; non signé pour le crédit (filigrane @SLOWZ05)",
+      "sha256": "4503db23f201e0a8fa12b1e2c6c23073c694241e5e0b9f916cf35de903b9b570"
+    },
+    {
+      "file": "BON-thresh-0512.mp4",
+      "champ": "thresh",
+      "label": "bon",
+      "set": "temoin",
+      "note": "session 05/12 : « 锤石 » au-dessus du joueur ; non signé pour le crédit (filigrane @BingoQVQ)",
+      "sha256": "0bc8004965e2449f54535b7917e0d63d6252240d64905240b48b963595d5e79c"
+    }
+  ]
+}
