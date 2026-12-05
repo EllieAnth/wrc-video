@@ -78,7 +78,8 @@
       "note": null,
       "champions": [
         "ekko",
-        "renekton"
+        "renekton",
+        "skarner"
       ]
     },
     "https://www.youtube.com/channel/UCkMQiW_cWYX3g6A0B5Mxoag": {
@@ -147,7 +148,9 @@
       "note": null,
       "champions": [
         "galio",
-        "braum"
+        "braum",
+        "vladimir",
+        "amumu"
       ]
     },
     "https://www.youtube.com/channel/UCGnXCTZfumW3fagr0yoHc5Q": {
@@ -583,6 +586,28 @@
       "note": null,
       "champions": [
         "mordekaiser"
+      ]
+    },
+    "https://www.youtube.com/channel/UCk_e1Qo085LOUAqifsX-_PQ": {
+      "creator": "HellsDevil Plus",
+      "status": "pending",
+      "notifiedAt": null,
+      "answeredAt": null,
+      "contact": null,
+      "note": null,
+      "champions": [
+        "ksant"
+      ]
+    },
+    "https://www.youtube.com/channel/UCH86e4oErSqUVgZMDFpQF2Q": {
+      "creator": "Loid",
+      "status": "pending",
+      "notifiedAt": null,
+      "answeredAt": null,
+      "contact": null,
+      "note": null,
+      "champions": [
+        "shen"
       ]
     }
   }

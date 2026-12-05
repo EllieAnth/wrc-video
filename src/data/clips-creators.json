@@ -14,21 +14,6 @@
       "motion": 2.67
     }
   },
-  "shen": {
-    "src": "clips/shen-creator.mp4",
-    "creator": "ZARYNX",
-    "channel": "https://www.youtube.com/channel/UCgqe_bdpNRmCceH3CobLbCA",
-    "url": "https://www.youtube.com/watch?v=6OFrJXtYFvo",
-    "title": "Wild Rift Shen 1v5 PENTAKILL",
-    "kind": "search",
-    "start": 6.6,
-    "duration": 7,
-    "source": "1920x1080",
-    "checks": {
-      "wildRift": "title",
-      "motion": 4.4
-    }
-  },
   "teemo": {
     "src": "clips/teemo-creator.mp4",
     "creator": "Kokotti",
@@ -69,21 +54,6 @@
     "start": 2,
     "duration": 7,
     "source": "1080x1920"
-  },
-  "amumu": {
-    "src": "clips/amumu-creator.mp4",
-    "creator": "Rebengga",
-    "channel": "https://www.youtube.com/channel/UCkMQiW_cWYX3g6A0B5Mxoag",
-    "url": "https://www.youtube.com/watch?v=J5GtH1Hq78E",
-    "title": "WILD RIFT AMUMU COMBO TUTORIAL 101 #wildrift #rebengga",
-    "kind": "short",
-    "start": 3.2,
-    "duration": 7,
-    "source": "1080x1920",
-    "checks": {
-      "wildRift": "title",
-      "motion": 5.46
-    }
   },
   "brand": {
     "src": "clips/brand-creator.mp4",
@@ -538,21 +508,6 @@
       "motion": 1.98
     }
   },
-  "skarner": {
-    "src": "clips/skarner-creator.mp4",
-    "creator": "CommanderX23",
-    "channel": "https://www.youtube.com/channel/UCg_tK64HL-LJ2LaMhGSdeMA",
-    "url": "https://www.youtube.com/watch?v=wM6s_D0kpPY",
-    "title": "Skarner highlights #leagueoflegends #gaming #otp #wildrift #skarner #riotgames #gamer #memes",
-    "kind": "search",
-    "start": 100.3,
-    "duration": 7,
-    "source": "1920x1080",
-    "checks": {
-      "wildRift": "title",
-      "motion": 12.69
-    }
-  },
   "sona": {
     "src": "clips/sona-creator.mp4",
     "creator": "wulion",
@@ -641,21 +596,6 @@
     "checks": {
       "wildRift": "tags",
       "motion": 5.54
-    }
-  },
-  "ksant": {
-    "src": "clips/ksant-creator.mp4",
-    "creator": "YO en WILD RIFT",
-    "channel": "https://www.youtube.com/channel/UC4E3m809PPsFa_EXf2ihuCg",
-    "url": "https://www.youtube.com/watch?v=hUs9HLtkXcU",
-    "title": "First Time vs K’Sante… I Absolutely Stomped Him! 🔥 YO en WILD RIFT",
-    "kind": "search",
-    "start": 157.9,
-    "duration": 7,
-    "source": "1920x1080",
-    "checks": {
-      "wildRift": "title",
-      "motion": 4.89
     }
   },
   "soraka": {
@@ -761,6 +701,81 @@
     "checks": {
       "wildRift": "title",
       "motion": 3.66
+    }
+  },
+  "skarner": {
+    "src": "clips/skarner-creator.mp4",
+    "creator": "Royal - Wild Rift Gameplay",
+    "channel": "https://www.youtube.com/channel/UCDbCg9iFLrkX8ZJaMwvpbOw",
+    "url": "https://www.youtube.com/watch?v=ineCm1_kJpg",
+    "title": "THIS IS WHY SKARNER IS ONE OF THE BEST JUNGLERS THIS SEASON",
+    "kind": "search",
+    "start": 63.9,
+    "duration": 7,
+    "source": "1920x1080",
+    "checks": {
+      "wildRift": "tags",
+      "motion": 3.52
+    }
+  },
+  "ksant": {
+    "src": "clips/ksant-creator.mp4",
+    "creator": "HellsDevil Plus",
+    "channel": "https://www.youtube.com/channel/UCk_e1Qo085LOUAqifsX-_PQ",
+    "url": "https://www.youtube.com/watch?v=bg5uJVAqEcE",
+    "title": "Ksante Is BEYOND BROKEN!!! - Wild Rift HellsDevil Plus Gameplay",
+    "kind": "search",
+    "start": 378.7,
+    "duration": 7,
+    "source": "1920x960",
+    "checks": {
+      "wildRift": "title",
+      "motion": 2.13
+    }
+  },
+  "vladimir": {
+    "src": "clips/vladimir-creator.mp4",
+    "creator": "Tiarty - China Wild Rift",
+    "channel": "https://www.youtube.com/channel/UCJC1TNXpRYi8zKkSFtg2-Uw",
+    "url": "https://www.youtube.com/watch?v=WvSdw5BI0og",
+    "title": "Vladimir Gets Four - China Wild Rift New #vladimir #chinaserver #wildrift",
+    "kind": "short",
+    "start": 8.4,
+    "duration": 7,
+    "source": "1920x1920",
+    "checks": {
+      "wildRift": "title",
+      "motion": 12.06
+    }
+  },
+  "shen": {
+    "src": "clips/shen-creator.mp4",
+    "creator": "Loid",
+    "channel": "https://www.youtube.com/channel/UCH86e4oErSqUVgZMDFpQF2Q",
+    "url": "https://www.youtube.com/watch?v=RAgd3poy4Cs",
+    "title": "Shen +S Tier - GRANDMASTER | WILD RIFT",
+    "kind": "ranked",
+    "start": 538.1,
+    "duration": 7,
+    "source": "1920x864",
+    "checks": {
+      "wildRift": "title",
+      "motion": 2.25
+    }
+  },
+  "amumu": {
+    "src": "clips/amumu-creator.mp4",
+    "creator": "Tiarty - China Wild Rift",
+    "channel": "https://www.youtube.com/channel/UCJC1TNXpRYi8zKkSFtg2-Uw",
+    "url": "https://www.youtube.com/watch?v=AEEiLLSl80A",
+    "title": "Triplekills Amumu - China Wild Rift New #amumu #chinaserver #wildrift",
+    "kind": "short",
+    "start": 0,
+    "duration": 7,
+    "source": "1920x1920",
+    "checks": {
+      "wildRift": "title",
+      "motion": 6.13
     }
   }
 }

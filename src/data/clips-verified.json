@@ -35,6 +35,69 @@
       "by": "Anthony",
       "at": "2026-12-04",
       "evidence": "vidéo TikTok v4 et planche des trois clips, en session : « tous les clips étaient bons »"
+    },
+    "nocturne": {
+      "url": "https://www.youtube.com/watch?v=uvOx9MIp4Ds",
+      "start": 10.6,
+      "by": "session Claude (Opus 5.5)",
+      "at": "2026-12-05",
+      "evidence": "joueur contrôlé « Icarry » (barre verte) ; chat « …rry (Nocturne): Serpent’s Fang - need 130 Gold » ; ennemis « Nearsighted » (ultime de Nocturne)"
+    },
+    "garen": {
+      "url": "https://www.youtube.com/watch?v=a0aGqQh6pHY",
+      "start": 3.7,
+      "by": "session Claude (Opus 5.5)",
+      "at": "2026-12-05",
+      "evidence": "barre d’incantation « Demacian Justice » (ultime de Garen) sous le joueur contrôlé « iCarry » ; ennemis « Silenced » (Q de Garen)"
+    },
+    "teemo": {
+      "url": "https://www.youtube.com/watch?v=ngsQ2F4iPXU",
+      "start": 28,
+      "by": "session Claude (Opus 5.5)",
+      "at": "2026-12-05",
+      "evidence": "joueur contrôlé « TwTvKökotti » = chaîne Kokotti ; portrait de Teemo comme tueur dans l’annonce « QUADRUPLÉ ! » ; chat « incroyable Teemo »"
+    },
+    "galio": {
+      "url": "https://www.youtube.com/watch?v=pTHW50cXUZw",
+      "start": 3.7,
+      "by": "session Claude (Opus 5.5)",
+      "at": "2026-12-05",
+      "evidence": "barre d’incantation « 杜朗护盾 » (Bouclier de Durand, W de Galio) sous le champion contrôlé"
+    },
+    "skarner": {
+      "url": "https://www.youtube.com/watch?v=ineCm1_kJpg",
+      "start": 63.9,
+      "by": "session Claude (Opus 5.5)",
+      "at": "2026-12-05",
+      "evidence": "icônes de sorts du HUD identiques à public/spells/skarner-E et skarner-R ; bouton d’attaque remplacé par le Q (Shattered Earth)"
+    },
+    "ksant": {
+      "url": "https://www.youtube.com/watch?v=bg5uJVAqEcE",
+      "start": 378.7,
+      "by": "session Claude (Opus 5.5)",
+      "at": "2026-12-05",
+      "evidence": "icônes de sorts du HUD identiques à public/spells/k-sante-E (sphère tressée) et k-sante-W (totems) ; joueur contrôlé « HellsDevilYT » = chaîne HellsDevil Plus"
+    },
+    "vladimir": {
+      "url": "https://www.youtube.com/watch?v=WvSdw5BI0og",
+      "start": 8.4,
+      "by": "session Claude (Opus 5.5)",
+      "at": "2026-12-05",
+      "evidence": "nom « 弗拉基米尔 » (Vladimir, client chinois qui affiche le champion) au-dessus du champion contrôlé, barre verte ; barre « 血之潮汐 » (Tides of Blood)"
+    },
+    "shen": {
+      "url": "https://www.youtube.com/watch?v=RAgd3poy4Cs",
+      "start": 538.1,
+      "by": "session Claude (Opus 5.5)",
+      "at": "2026-12-05",
+      "evidence": "icônes du HUD Q (épée), W (cercle et épée), E (ruée), R identiques à public/spells/shen-* ; attaque renforcée par le Q"
+    },
+    "amumu": {
+      "url": "https://www.youtube.com/watch?v=AEEiLLSl80A",
+      "start": 0,
+      "by": "session Claude (Opus 5.5)",
+      "at": "2026-12-05",
+      "evidence": "nom « 阿木木 » (Amumu, client chinois) au-dessus du champion contrôlé, barre verte ; ennemis « 晕眩 » (étourdis) ; récapitulatif de mort après 5,5 s, au-delà de la scène de rôle (5 s)"
     }
   }
 }
