@@ -98,6 +98,13 @@
       "by": "session Claude (Opus 5.5)",
       "at": "2026-12-05",
       "evidence": "nom « 阿木木 » (Amumu, client chinois) au-dessus du champion contrôlé, barre verte ; ennemis « 晕眩 » (étourdis) ; récapitulatif de mort après 5,5 s, au-delà de la scène de rôle (5 s)"
+    },
+    "ezreal": {
+      "url": "https://www.youtube.com/watch?v=qAn8-cMQf_E",
+      "start": 18.5,
+      "by": "session Claude (Opus 5.5)",
+      "at": "2026-12-08",
+      "evidence": "planche 1 image/s du clip de 7 s : barres d’incantation « Trueshot Barrage » (2 fois) et « Arcane Shift » lues à l’écran, au-dessus du joueur qui tient la manette"
     }
   }
 }
