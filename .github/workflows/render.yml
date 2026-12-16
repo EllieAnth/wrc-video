@@ -8,6 +8,7 @@ name: Render weekly videos
 on:
   schedule:
     - cron: '30 9 * * 1' # lundi 09:30 UTC — la tier list du site est régénérée avant
+    - cron: '30 8 * * 2' # mardi : re-rendu sur la tier list du mardi (périmée 4 semaines sur 6 au mardi, mesuré le 16/12) — nexus-core le republie à 11:00, la revue sociale le lit à 12:05
   workflow_dispatch:
     inputs:
       formats:
