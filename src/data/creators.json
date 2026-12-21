@@ -150,7 +150,8 @@
         "galio",
         "braum",
         "vladimir",
-        "amumu"
+        "amumu",
+        "nautilus"
       ]
     },
     "https://www.youtube.com/channel/UCGnXCTZfumW3fagr0yoHc5Q": {
@@ -296,7 +297,8 @@
       "note": null,
       "champions": [
         "yasuo",
-        "hwei"
+        "hwei",
+        "heimerdinger"
       ]
     },
     "https://www.youtube.com/channel/UCx8N8d1-J1cVr6lzUwMQwsw": {
@@ -463,7 +465,8 @@
       "champions": [
         "nocturne",
         "syndra",
-        "garen"
+        "garen",
+        "orianna"
       ]
     },
     "https://www.youtube.com/channel/UCAXndbK-XYdvkDOYOlBjgWQ": {
@@ -541,7 +544,8 @@
       "note": null,
       "champions": [
         "irelia",
-        "soraka"
+        "soraka",
+        "zyra"
       ]
     },
     "https://www.youtube.com/channel/UC4E3m809PPsFa_EXf2ihuCg": {
@@ -608,6 +612,28 @@
       "note": null,
       "champions": [
         "shen"
+      ]
+    },
+    "https://www.youtube.com/channel/UC1iW9nhGkPgwCRKs7B2gafQ": {
+      "creator": "PentaKayle (RK)",
+      "status": "pending",
+      "notifiedAt": null,
+      "answeredAt": null,
+      "contact": null,
+      "note": null,
+      "champions": [
+        "fiora"
+      ]
+    },
+    "https://www.youtube.com/channel/UCKinVkSRuHVavvNxnKO0xEA": {
+      "creator": "Wild Rift China Server",
+      "status": "pending",
+      "notifiedAt": null,
+      "answeredAt": null,
+      "contact": null,
+      "note": null,
+      "champions": [
+        "reksai"
       ]
     }
   }

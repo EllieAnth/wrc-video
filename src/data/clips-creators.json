@@ -386,7 +386,11 @@
     "kind": "short",
     "start": 24.6,
     "duration": 7,
-    "source": "1080x1920"
+    "source": "1080x1920",
+    "checks": {
+      "wildRift": "title",
+      "motion": 2.38
+    }
   },
   "shyvana": {
     "src": "clips/shyvana-creator.mp4",
@@ -461,6 +465,10 @@
     "checks": {
       "wildRift": "title",
       "motion": 6.78
+    },
+    "identity": {
+      "verdict": "doubt",
+      "evidence": "aucune barre d’incantation lisible"
     }
   },
   "syndra": {
@@ -491,6 +499,10 @@
     "checks": {
       "wildRift": "title",
       "motion": 5.71
+    },
+    "identity": {
+      "verdict": "accept",
+      "evidence": "barre « 最冬之咬 » (braum 寒冬之咬) à 4.5 s"
     }
   },
   "rell": {
@@ -536,6 +548,10 @@
     "checks": {
       "wildRift": "title",
       "motion": 3.55
+    },
+    "identity": {
+      "verdict": "doubt",
+      "evidence": "aucune barre d’incantation lisible"
     }
   },
   "vex": {
@@ -705,6 +721,10 @@
     "checks": {
       "wildRift": "title",
       "motion": 3.66
+    },
+    "identity": {
+      "verdict": "doubt",
+      "evidence": "aucune barre d’incantation lisible"
     }
   },
   "skarner": {
@@ -780,6 +800,104 @@
     "checks": {
       "wildRift": "title",
       "motion": 6.13
+    },
+    "identity": {
+      "verdict": "accept",
+      "evidence": "barre « 绷带睹引 » (amumu 绷带牵引) à 0.5 s"
+    }
+  },
+  "orianna": {
+    "src": "clips/orianna-creator.mp4",
+    "creator": "OUTSIDER WR",
+    "channel": "https://www.youtube.com/channel/UC-QXKllezN9OxLh6S-F8B9g",
+    "url": "https://www.youtube.com/watch?v=YEmAd-aaXb0",
+    "title": "Wild Rift Orianna Still Good Pick in Mid Lane! Season 22",
+    "kind": "search",
+    "start": 9.2,
+    "duration": 7,
+    "source": "1920x1080",
+    "checks": {
+      "wildRift": "title",
+      "motion": 5.54
+    }
+  },
+  "zyra": {
+    "src": "clips/zyra-creator.mp4",
+    "creator": "iTzSTU4RT",
+    "channel": "https://www.youtube.com/channel/UCENcTdPf7Or6mHoFDHJAoFQ",
+    "url": "https://www.youtube.com/watch?v=OxB80x_sBr0",
+    "title": "THE FLASH COMBO ON ZYRA 🔥 #wildrift #leagueoflegends #lolmobile",
+    "kind": "short",
+    "start": 10.8,
+    "duration": 7,
+    "source": "1080x1920",
+    "checks": {
+      "wildRift": "title",
+      "motion": 2.77
+    }
+  },
+  "fiora": {
+    "src": "clips/fiora-creator.mp4",
+    "creator": "PentaKayle (RK)",
+    "channel": "https://www.youtube.com/channel/UC1iW9nhGkPgwCRKs7B2gafQ",
+    "url": "https://www.youtube.com/watch?v=k1RiDJKHSnQ",
+    "title": "Wild Rift: yes yes yes kayle beats fiora top lane💅",
+    "kind": "highlights",
+    "start": 12.4,
+    "duration": 7,
+    "source": "1920x1080",
+    "checks": {
+      "wildRift": "title",
+      "motion": 3.81
+    }
+  },
+  "heimerdinger": {
+    "src": "clips/heimerdinger-creator.mp4",
+    "creator": "Night Challenger Wild Rift",
+    "channel": "https://www.youtube.com/channel/UC8iUseZGyQyTy2_v1Twl_eg",
+    "url": "https://www.youtube.com/watch?v=SewYNIOdxYk",
+    "title": "WILD RIFT HEIMERDINGER - TOP 2 HEIMERDINGER GAMEPLAY - GRANDMASTER RANKED",
+    "kind": "video",
+    "start": 846.4,
+    "duration": 7,
+    "source": "1920x864",
+    "checks": {
+      "wildRift": "title",
+      "motion": 5.8
+    }
+  },
+  "nautilus": {
+    "src": "clips/nautilus-creator.mp4",
+    "creator": "Tiarty - China Wild Rift",
+    "channel": "https://www.youtube.com/channel/UCJC1TNXpRYi8zKkSFtg2-Uw",
+    "url": "https://www.youtube.com/watch?v=orDbnsrElfY",
+    "title": "Mage Build NAUTILUS Jungle Is Pure One Shot Power - Tiarty China Wild Rift New Build & Runes",
+    "kind": "highlights",
+    "start": 1.6,
+    "duration": 7,
+    "source": "1920x1080",
+    "checks": {
+      "wildRift": "title",
+      "motion": 6.56
+    }
+  },
+  "reksai": {
+    "src": "clips/reksai-creator.mp4",
+    "creator": "Wild Rift China Server",
+    "channel": "https://www.youtube.com/channel/UCKinVkSRuHVavvNxnKO0xEA",
+    "url": "https://www.youtube.com/watch?v=IibH_OnB9_A",
+    "title": "Wild Rift China Nv Long With Rek'sai - Every Lane Is a Hunting Ground!",
+    "kind": "search",
+    "start": 119.5,
+    "duration": 7,
+    "source": "1920x1080",
+    "checks": {
+      "wildRift": "title",
+      "motion": 2.32
+    },
+    "identity": {
+      "verdict": "doubt",
+      "evidence": "aucune barre d’incantation lisible"
     }
   }
 }
