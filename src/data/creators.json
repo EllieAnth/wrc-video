@@ -151,7 +151,8 @@
         "braum",
         "vladimir",
         "amumu",
-        "nautilus"
+        "nautilus",
+        "lulu"
       ]
     },
     "https://www.youtube.com/channel/UCGnXCTZfumW3fagr0yoHc5Q": {
@@ -634,6 +635,39 @@
       "note": null,
       "champions": [
         "reksai"
+      ]
+    },
+    "https://www.youtube.com/channel/UC1Gf_uzRdqjCnpBRPOxxEaQ": {
+      "creator": "Soultaker - Wild Rift",
+      "status": "pending",
+      "notifiedAt": null,
+      "answeredAt": null,
+      "contact": null,
+      "note": null,
+      "champions": [
+        "nidalee"
+      ]
+    },
+    "https://www.youtube.com/channel/UCfEBGVtfm7gu8-Blans71Bg": {
+      "creator": " AXE Wild Rift ",
+      "status": "pending",
+      "notifiedAt": null,
+      "answeredAt": null,
+      "contact": null,
+      "note": null,
+      "champions": [
+        "urgot"
+      ]
+    },
+    "https://www.youtube.com/channel/UCpu3HFPcueXRSu5EYcEklKw": {
+      "creator": "K ۶ৎ",
+      "status": "pending",
+      "notifiedAt": null,
+      "answeredAt": null,
+      "contact": null,
+      "note": null,
+      "champions": [
+        "milio"
       ]
     }
   }

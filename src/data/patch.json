@@ -1,403 +1,280 @@
 {
-  "patch": "7.3h",
+  "patch": "7.3i",
   "week": {
-    "start": "2026-12-14",
-    "end": "2026-12-20"
+    "start": "2026-12-21",
+    "end": "2026-12-27"
   },
   "rank": "Master+",
-  "syncedAt": "2026-12-21",
-  "version": "7.3h",
-  "date": "2026-12-10",
-  "notesVersion": "7.3h",
+  "syncedAt": "2026-12-28",
+  "version": "7.3i",
+  "date": "2026-12-23",
+  "notesVersion": "7.3i",
   "buffs": [
     {
-      "key": "tryndamere",
-      "name": "Tryndamere",
+      "key": "kayle",
+      "name": "Kayle",
       "type": "buff",
-      "summary": "Bloodlust now comes back in 10.5s instead of 12s and Spinning Slash generates 4 Fury per enemy hit instead of 2.",
-      "abilities": [
-        {
-          "slot": "Q",
-          "name": "Bloodlust"
-        },
-        {
-          "slot": "E",
-          "name": "Spinning Slash"
-        }
-      ],
-      "palette": [
-        "#e1a893",
-        "#7cdcc4"
-      ]
-    },
-    {
-      "key": "fizz",
-      "name": "Fizz",
-      "type": "buff",
-      "summary": "Fizz goes to 34 base armor, Rending Wave comes back in 8/7/6/5s and Chum the Waters gains 25 to 50 base damage depending on distance.",
-      "abilities": [
-        {
-          "slot": "W",
-          "name": "Rending Wave"
-        },
-        {
-          "slot": "R",
-          "name": "Chum the Waters"
-        }
-      ],
-      "palette": [
-        "#69bcf7",
-        "#b886de"
-      ]
-    },
-    {
-      "key": "viego",
-      "name": "Viego",
-      "type": "buff",
-      "summary": "Viego goes to 64 base attack damage.",
-      "abilities": [],
-      "palette": [
-        "#94b8d1",
-        "#b09bd2"
-      ]
-    },
-    {
-      "key": "lulu",
-      "name": "Lulu",
-      "type": "buff",
-      "summary": "Glitterlance deals 60/105/150/195 + 50% ability power, Whimsy travels faster and Help, Pix! comes back in 10/9.5/9/8.5s.",
-      "abilities": [
-        {
-          "slot": "Q",
-          "name": "Glitterlance"
-        },
-        {
-          "slot": "W",
-          "name": "Whimsy"
-        },
-        {
-          "slot": "E",
-          "name": "Help, Pix!"
-        }
-      ],
-      "palette": [
-        "#ff8a80",
-        "#ab9ed3"
-      ]
-    },
-    {
-      "key": "tristana",
-      "name": "Tristana",
-      "type": "buff",
-      "summary": "Tristana's base attack range goes to 5.75 and her attack damage per level to 4.5.",
-      "abilities": [],
-      "palette": [
-        "#9289ff",
-        "#ff7489"
-      ]
-    },
-    {
-      "key": "yunara",
-      "name": "Yunara",
-      "type": "buff",
-      "summary": "Vow of the First Lands adds 10% bonus damage on critical strike and Cultivation of Spirit grants 30/40/50/60% attack speed.",
+      "summary": "Divine Ascent raises Kayle's attack range to 550 from level 5 and to 600 from level 13.",
       "abilities": [
         {
           "slot": "P",
-          "name": "Vow of the First Lands"
-        },
-        {
-          "slot": "Q",
-          "name": "Cultivation of Spirit"
+          "name": "Divine Ascent"
         }
       ],
       "palette": [
-        "#8f5eff",
-        "#eba48d"
+        "#ffab6c",
+        "#febd61"
       ]
     },
     {
-      "key": "nasus",
-      "name": "Nasus",
+      "key": "milio",
+      "name": "Milio",
       "type": "buff",
-      "summary": "Siphoning Strike's stacks go from 5 to 6.",
+      "summary": "Warm Hugs' shield now scales with 40% ability power instead of 30%.",
+      "abilities": [
+        {
+          "slot": "E",
+          "name": "Warm Hugs"
+        }
+      ],
+      "palette": [
+        "#ff9760",
+        "#a2e09a"
+      ]
+    },
+    {
+      "key": "ziggs",
+      "name": "Ziggs",
+      "type": "buff",
+      "summary": "Ziggs now gains 5 armor per level instead of 4.",
+      "abilities": [],
+      "palette": [
+        "#f5af79",
+        "#b9ec77"
+      ]
+    },
+    {
+      "key": "seraphine",
+      "name": "Seraphine",
+      "type": "buff",
+      "summary": "High Note now has a 9/8/7/6s cooldown and deals 60/85/110/135 base damage; Beat Drop's slow lasts 1.2s instead of 1s.",
       "abilities": [
         {
           "slot": "Q",
-          "name": "Siphoning Strike"
+          "name": "High Note"
+        },
+        {
+          "slot": "E",
+          "name": "Beat Drop"
         }
       ],
       "palette": [
-        "#bb4cff",
-        "#daba88"
+        "#ff60a9",
+        "#8ac2d0"
       ]
     },
     {
-      "key": "reksai",
-      "name": "Rek'Sai",
+      "key": "alistar",
+      "name": "Alistar",
       "type": "buff",
-      "summary": "Rek'Sai gains movement speed, attack speed per level, healing on her Fury, speed and damage on her Q, and Void Rush deals up to 25% of the target's max health.",
+      "summary": "Alistar goes to 3.45 movement speed; Triumphant Roar heals him for 30 to 226 and his allies for 45 to 339, based on level.",
       "abilities": [
         {
           "slot": "P",
-          "name": "Fury of the Xer'Sai"
-        },
-        {
-          "slot": "Q",
-          "name": "Queen's Wrath"
-        },
-        {
-          "slot": "R",
-          "name": "Void Rush"
+          "name": "Triumphant Roar"
         }
       ],
       "palette": [
-        "#32d7ff",
-        "#ff33a5"
+        "#9d6eff",
+        "#ccb29e"
+      ]
+    },
+    {
+      "key": "diana",
+      "name": "Diana",
+      "type": "buff",
+      "summary": "Pale Cascade's base shield goes to 50/80/110/140.",
+      "abilities": [
+        {
+          "slot": "W",
+          "name": "Pale Cascade"
+        }
+      ],
+      "palette": [
+        "#d596b0",
+        "#a1a7d4"
       ]
     }
   ],
   "nerfs": [
     {
-      "key": "hwei",
-      "name": "Hwei",
+      "key": "fizz",
+      "name": "Fizz",
       "type": "nerf",
-      "summary": "Hwei goes to 600 base health and 10 base mana regen.",
-      "abilities": [],
-      "palette": [
-        "#58cff6",
-        "#e790a5"
-      ]
-    },
-    {
-      "key": "vladimir",
-      "name": "Vladimir",
-      "type": "nerf",
-      "summary": "Vladimir goes to 34 base armor and Tides of Blood deals 2% of his max health instead of 3%.",
+      "summary": "Seastone Trident now deals 85% of its damage to monsters instead of 100%.",
       "abilities": [
         {
-          "slot": "E",
-          "name": "Tides of Blood"
+          "slot": "P",
+          "name": "Seastone Trident"
         }
       ],
       "palette": [
-        "#ff7c6e",
-        "#ff5f67"
-      ]
-    },
-    {
-      "key": "nocturne",
-      "name": "Nocturne",
-      "type": "nerf",
-      "summary": "Nocturne goes to 56 base attack damage but 4 per level, Shroud of Darkness slows by 20% at all ranks and Paranoia goes to 110% bonus attack damage.",
-      "abilities": [
-        {
-          "slot": "W",
-          "name": "Shroud of Darkness"
-        },
-        {
-          "slot": "R",
-          "name": "Paranoia"
-        }
-      ],
-      "palette": [
-        "#857aff",
-        "#6395ff"
+        "#69bcf7",
+        "#b886de"
       ]
     }
   ],
   "adjustments": [],
   "items": [
     {
-      "key": "blade-of-the-ruined-king",
-      "name": "Blade of the Ruined King",
-      "type": "buff",
-      "summary": "Ruined Strikes deals 9% melee damage instead of 8%.",
-      "image": "items/blade-of-the-ruined-king.webp"
+      "key": "stormsurge",
+      "name": "Stormsurge",
+      "type": "nerf",
+      "summary": "Stormsurge goes back to 2,900 gold instead of 2,800.",
+      "image": "items/stormsurge.png"
     },
     {
-      "key": "fated-ashes",
-      "name": "Fated Ashes",
+      "key": "radiant-virtue",
+      "name": "Radiant Virtue",
       "type": "nerf",
-      "summary": "Fated Ashes costs 800 gold and grants 30 ability power.",
-      "image": null
+      "summary": "Guiding Light now heals for 2% max health per second instead of 2.5%.",
+      "image": "items/radiant-virtue.webp"
+    },
+    {
+      "key": "knights-vow",
+      "name": "Knight's Vow",
+      "type": "nerf",
+      "summary": "Sacrifice now redirects 10% of damage instead of 12%.",
+      "image": "items/knights-vow.png"
     }
   ],
   "effects": [
     {
-      "key": "reksai",
-      "name": "Rek'Sai",
+      "key": "milio",
+      "name": "Milio",
       "type": "buff",
-      "wrBefore": 38.7,
-      "wrAfter": 51.34,
-      "wrDelta": 12.64,
-      "days": 10,
-      "pickBefore": 5.27,
-      "pickAfter": 5.44,
-      "pickDelta": 0.17,
+      "wrBefore": 48.11,
+      "wrAfter": 51.18,
+      "wrDelta": 3.07,
+      "days": 4,
+      "pickBefore": 2.32,
+      "pickAfter": 3.2,
+      "pickDelta": 0.88,
       "palette": [
-        "#32d7ff",
-        "#ff33a5"
+        "#ff9760",
+        "#a2e09a"
       ]
     },
     {
-      "key": "vladimir",
-      "name": "Vladimir",
-      "type": "nerf",
-      "wrBefore": 52.38,
-      "wrAfter": 48.96,
-      "wrDelta": -3.42,
-      "days": 10,
-      "pickBefore": 5.69,
-      "pickAfter": 2.72,
-      "pickDelta": -2.97,
+      "key": "alistar",
+      "name": "Alistar",
+      "type": "buff",
+      "wrBefore": 48.5,
+      "wrAfter": 49.7,
+      "wrDelta": 1.2,
+      "days": 4,
+      "pickBefore": 3.92,
+      "pickAfter": 4.27,
+      "pickDelta": 0.35,
       "palette": [
-        "#ff7c6e",
-        "#ff5f67"
+        "#9d6eff",
+        "#ccb29e"
       ]
     },
     {
-      "key": "lulu",
-      "name": "Lulu",
-      "type": "buff",
-      "wrBefore": 47.29,
-      "wrAfter": 50.09,
-      "wrDelta": 2.8,
-      "days": 10,
-      "pickBefore": 7.63,
-      "pickAfter": 10.56,
-      "pickDelta": 2.93,
+      "key": "ezreal",
+      "name": "Ezreal",
+      "type": "adjust",
+      "wrBefore": 51.87,
+      "wrAfter": 52.92,
+      "wrDelta": 1.05,
+      "days": 4,
+      "pickBefore": 16.1,
+      "pickAfter": 17.38,
+      "pickDelta": 1.28,
       "palette": [
-        "#ff8a80",
-        "#ab9ed3"
+        "#eeae80",
+        "#a19dde"
+      ]
+    },
+    {
+      "key": "seraphine",
+      "name": "Seraphine",
+      "type": "buff",
+      "wrBefore": 48.98,
+      "wrAfter": 49.57,
+      "wrDelta": 0.59,
+      "days": 4,
+      "pickBefore": 7.12,
+      "pickAfter": 7.69,
+      "pickDelta": 0.57,
+      "palette": [
+        "#ff60a9",
+        "#8ac2d0"
+      ]
+    },
+    {
+      "key": "kayle",
+      "name": "Kayle",
+      "type": "buff",
+      "wrBefore": 48.65,
+      "wrAfter": 49.22,
+      "wrDelta": 0.57,
+      "days": 4,
+      "pickBefore": 1.72,
+      "pickAfter": 4.05,
+      "pickDelta": 2.33,
+      "palette": [
+        "#ffab6c",
+        "#febd61"
+      ]
+    },
+    {
+      "key": "ziggs",
+      "name": "Ziggs",
+      "type": "buff",
+      "wrBefore": 48.16,
+      "wrAfter": 48.57,
+      "wrDelta": 0.41,
+      "days": 4,
+      "pickBefore": 6,
+      "pickAfter": 9.18,
+      "pickDelta": 3.18,
+      "palette": [
+        "#f5af79",
+        "#b9ec77"
+      ]
+    },
+    {
+      "key": "diana",
+      "name": "Diana",
+      "type": "buff",
+      "wrBefore": 50.07,
+      "wrAfter": 50.46,
+      "wrDelta": 0.39,
+      "days": 4,
+      "pickBefore": 1,
+      "pickAfter": 1.93,
+      "pickDelta": 0.93,
+      "palette": [
+        "#d596b0",
+        "#a1a7d4"
       ]
     },
     {
       "key": "fizz",
       "name": "Fizz",
-      "type": "buff",
-      "wrBefore": 48,
-      "wrAfter": 50.31,
-      "wrDelta": 2.31,
-      "days": 10,
-      "pickBefore": 2.26,
-      "pickAfter": 3.78,
-      "pickDelta": 1.52,
+      "type": "nerf",
+      "wrBefore": 50.57,
+      "wrAfter": 50.38,
+      "wrDelta": -0.19,
+      "days": 4,
+      "pickBefore": 3.81,
+      "pickAfter": 2.13,
+      "pickDelta": -1.68,
       "palette": [
         "#69bcf7",
         "#b886de"
-      ]
-    },
-    {
-      "key": "yunara",
-      "name": "Yunara",
-      "type": "buff",
-      "wrBefore": 48.18,
-      "wrAfter": 50.37,
-      "wrDelta": 2.19,
-      "days": 10,
-      "pickBefore": 4.72,
-      "pickAfter": 8.46,
-      "pickDelta": 3.74,
-      "palette": [
-        "#8f5eff",
-        "#eba48d"
-      ]
-    },
-    {
-      "key": "nocturne",
-      "name": "Nocturne",
-      "type": "nerf",
-      "wrBefore": 52.64,
-      "wrAfter": 50.68,
-      "wrDelta": -1.96,
-      "days": 10,
-      "pickBefore": 6.24,
-      "pickAfter": 5.27,
-      "pickDelta": -0.97,
-      "palette": [
-        "#857aff",
-        "#6395ff"
-      ]
-    },
-    {
-      "key": "tristana",
-      "name": "Tristana",
-      "type": "buff",
-      "wrBefore": 48.32,
-      "wrAfter": 49.95,
-      "wrDelta": 1.63,
-      "days": 10,
-      "pickBefore": 8.15,
-      "pickAfter": 10.29,
-      "pickDelta": 2.14,
-      "palette": [
-        "#9289ff",
-        "#ff7489"
-      ]
-    },
-    {
-      "key": "nasus",
-      "name": "Nasus",
-      "type": "buff",
-      "wrBefore": 47.19,
-      "wrAfter": 47.97,
-      "wrDelta": 0.78,
-      "days": 10,
-      "pickBefore": 6.5,
-      "pickAfter": 11.44,
-      "pickDelta": 4.94,
-      "palette": [
-        "#bb4cff",
-        "#daba88"
-      ]
-    },
-    {
-      "key": "tryndamere",
-      "name": "Tryndamere",
-      "type": "buff",
-      "wrBefore": 45.88,
-      "wrAfter": 46.25,
-      "wrDelta": 0.37,
-      "days": 10,
-      "pickBefore": 1.86,
-      "pickAfter": 2.34,
-      "pickDelta": 0.48,
-      "palette": [
-        "#e1a893",
-        "#7cdcc4"
-      ]
-    },
-    {
-      "key": "viego",
-      "name": "Viego",
-      "type": "buff",
-      "wrBefore": 47.69,
-      "wrAfter": 47.52,
-      "wrDelta": -0.17,
-      "days": 10,
-      "pickBefore": 3.32,
-      "pickAfter": 4.48,
-      "pickDelta": 1.16,
-      "palette": [
-        "#94b8d1",
-        "#b09bd2"
-      ]
-    },
-    {
-      "key": "hwei",
-      "name": "Hwei",
-      "type": "nerf",
-      "wrBefore": 52.86,
-      "wrAfter": 52.74,
-      "wrDelta": -0.12,
-      "days": 10,
-      "pickBefore": 4.62,
-      "pickAfter": 3.35,
-      "pickDelta": -1.27,
-      "palette": [
-        "#58cff6",
-        "#e790a5"
       ]
     }
   ]

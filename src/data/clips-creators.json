@@ -286,7 +286,11 @@
     "kind": "short",
     "start": 14.6,
     "duration": 7,
-    "source": "1080x1920"
+    "source": "1080x1920",
+    "checks": {
+      "wildRift": "title",
+      "motion": 10.12
+    }
   },
   "draven": {
     "src": "clips/draven-creator.mp4",
@@ -319,7 +323,11 @@
     "kind": "search",
     "start": 23.3,
     "duration": 7,
-    "source": "1920x858"
+    "source": "1920x858",
+    "checks": {
+      "wildRift": "title",
+      "motion": 4.27
+    }
   },
   "ashe": {
     "src": "clips/ashe-creator.mp4",
@@ -706,6 +714,10 @@
     "checks": {
       "wildRift": "title",
       "motion": 3.98
+    },
+    "identity": {
+      "verdict": "accept",
+      "evidence": "barre « Flap, Flap, Flap » (smolder Flap Flap Flap) à 2.5 s ; barre « Flap, Flap, Flap » (smolder Flap Flap Flap) à 3.0 s ; barre « | ‘mmooommmm: » (smolder MMOOOMMM!) à 4.5 s"
     }
   },
   "mordekaiser": {
@@ -740,6 +752,10 @@
     "checks": {
       "wildRift": "tags",
       "motion": 3.52
+    },
+    "identity": {
+      "verdict": "doubt",
+      "evidence": "aucune barre d’incantation lisible"
     }
   },
   "ksant": {
@@ -755,6 +771,10 @@
     "checks": {
       "wildRift": "title",
       "motion": 2.13
+    },
+    "identity": {
+      "verdict": "doubt",
+      "evidence": "aucune barre d’incantation lisible"
     }
   },
   "vladimir": {
@@ -894,6 +914,70 @@
     "checks": {
       "wildRift": "title",
       "motion": 2.32
+    },
+    "identity": {
+      "verdict": "doubt",
+      "evidence": "aucune barre d’incantation lisible"
+    }
+  },
+  "lulu": {
+    "src": "clips/lulu-creator.mp4",
+    "creator": "Tiarty - China Wild Rift",
+    "channel": "https://www.youtube.com/channel/UCJC1TNXpRYi8zKkSFtg2-Uw",
+    "url": "https://www.youtube.com/watch?v=7XQln88NQxk",
+    "title": "Lulu Save Malphite & Gets One - China Wild Rift New #lulu #chinaserver  #wildrift",
+    "kind": "short",
+    "start": 0,
+    "duration": 7,
+    "source": "1920x1920",
+    "checks": {
+      "wildRift": "title",
+      "motion": 8.87
+    }
+  },
+  "nidalee": {
+    "src": "clips/nidalee-creator.mp4",
+    "creator": "Soultaker - Wild Rift",
+    "channel": "https://www.youtube.com/channel/UC1Gf_uzRdqjCnpBRPOxxEaQ",
+    "url": "https://www.youtube.com/watch?v=dwqJoZnEYJE",
+    "title": "FIZZ JUNGLE THE MOST BROKEN META ONE-SHOT NIDALEE | BUILD RUNES SEASON 19 | SOVEREIGN RANK GAMEPLAY",
+    "kind": "highlights",
+    "start": 8.2,
+    "duration": 7,
+    "source": "1920x1080",
+    "checks": {
+      "wildRift": "tags",
+      "motion": 5.24
+    }
+  },
+  "urgot": {
+    "src": "clips/urgot-creator.mp4",
+    "creator": " AXE Wild Rift ",
+    "channel": "https://www.youtube.com/channel/UCfEBGVtfm7gu8-Blans71Bg",
+    "url": "https://www.youtube.com/watch?v=F5pErF0bW-w",
+    "title": "top 1 Urgot Wild Rift Gameplay pentakill #wildrift #axewildrift #wild_rift_gameplay",
+    "kind": "short",
+    "start": 21.2,
+    "duration": 7,
+    "source": "1080x1920",
+    "checks": {
+      "wildRift": "title",
+      "motion": 2.66
+    }
+  },
+  "milio": {
+    "src": "clips/milio-creator.mp4",
+    "creator": "K ۶ৎ",
+    "channel": "https://www.youtube.com/channel/UCpu3HFPcueXRSu5EYcEklKw",
+    "url": "https://www.youtube.com/watch?v=o26Iajq8o6k",
+    "title": "PENTAKILL DE MILIO NO ARAM | Wild Rift",
+    "kind": "search",
+    "start": 19.8,
+    "duration": 7,
+    "source": "1920x1080",
+    "checks": {
+      "wildRift": "title",
+      "motion": 5.86
     },
     "identity": {
       "verdict": "doubt",
