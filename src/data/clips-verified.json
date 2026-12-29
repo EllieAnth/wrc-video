@@ -161,6 +161,41 @@
       "by": "session Claude (Opus 5.6)",
       "at": "2026-12-29",
       "evidence": "spectateur : ligne active « Wagãoshadow » = chaîne WagaoShadow, portrait de Shyvana ; forme de dragon à l’écran"
+    },
+    "ashe": {
+      "url": "https://www.youtube.com/watch?v=rlQl6Ia1lyo",
+      "start": 13.3,
+      "by": "session Claude (Opus 5.6)",
+      "at": "2026-12-29",
+      "evidence": "barre d’incantation « Volley » (W d’Ashe) sous le joueur contrôlé « iCarry » ; icônes de Volley et de la Flèche de cristal au HUD"
+    },
+    "morgana": {
+      "url": "https://www.youtube.com/watch?v=eeKqbkhuJi4",
+      "start": 426,
+      "by": "session Claude (Opus 5.6)",
+      "at": "2026-12-29",
+      "evidence": "barre d’incantation « 灵魂镣铐 » (Soul Shackles, ultime de Morgana) sous le joueur contrôlé ; icônes W et R du HUD identiques à celles de Tencent ; portrait de Morgana en tueuse (« 你击败了敌人! »)"
+    },
+    "malphite": {
+      "url": "https://www.youtube.com/watch?v=TLBOWNoPXts",
+      "start": 857.5,
+      "by": "session Claude (Opus 5.6)",
+      "at": "2026-12-29",
+      "evidence": "icônes du Q et du E au HUD identiques à 10830201_malphite_q.png et 10830401_malphite_e.png, sur le joueur contrôlé (barre verte)"
+    },
+    "sona": {
+      "url": "https://www.youtube.com/watch?v=GHZzRc6TvC0",
+      "start": 604,
+      "by": "session Claude (Opus 5.6)",
+      "at": "2026-12-29",
+      "evidence": "les quatre icônes du HUD (Q bleu, W vert, E violet, R doré) identiques à 10470201 → 10470501_Sona ; auras de Sona autour du joueur contrôlé"
+    },
+    "lissandra": {
+      "url": "https://www.youtube.com/watch?v=idMUR0k-GA8",
+      "start": 568,
+      "by": "session Claude (Opus 5.6)",
+      "at": "2026-12-29",
+      "evidence": "joueur contrôlé « VV », nom porté par la carte « 丽桑卓 » (Lissandra) au début de la même vidéo ; icônes de ses sorts au HUD"
     }
   }
 }

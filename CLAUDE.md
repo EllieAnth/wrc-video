@@ -138,6 +138,14 @@ Rammus spectateur) ; faux rejets corrigés : statut « Charmed » sur une barre 
 barre), annonce « Rampage! » (liste `STOP`, trouvée sur le témoin Ezreal : le témoin n'est donc plus tout à fait neuf). Après
 correction : 0 faux accepté, 0 vrai rejeté, 7 vrais sur 18 en `accept`. Un rejet faux = ajouter le texte à `STOP`, rejouer le banc.
 
+**Tout S+ doit avoir un clip signé AVANT le lundi (29/12)** : `node scripts/clips-status.mjs` (lecture seule, exit 1 s'il en
+manque). Le Mac choisit à midi sur la tier list du moment, le rendu publié part le soir sur une plus récente : la vedette
+change entre les deux. Rek'Sai et Orianna sont sorties en illustration le 28/12 alors que leurs clips étaient téléchargés,
+jamais signés. Joué par `clips-weekly.sh` et par le `/travail-du-jour` de nexus-core. Signaux qui ont suffi le 29/12, quand
+`clip-identity` rendait `doubt` : icônes du HUD comparées à celles de Tencent (`abilityIconPath` dans
+`cn-library/heroes/<slug>.json` ; `public/spells/` porte les icônes PC, parfois différentes, ex. Q d'Orianna) ; nom chinois
+du champion au-dessus du joueur ; barre d'incantation. `--url` prend souvent l'intro (menu) : donner `--start`.
+
 ## Droits
 
 - Riot (« Legal Jibber Jabber ») : organique seulement, jamais de pub payante ; la mention fan-content

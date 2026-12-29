@@ -1,17 +1,17 @@
 {
   "malphite": {
     "src": "clips/malphite-creator.mp4",
-    "creator": "Mectard WR",
-    "channel": "https://www.youtube.com/channel/UCktXvDyUpWqdvERQon0gsrw",
-    "url": "https://www.youtube.com/watch?v=CGSTFy1C2vs",
-    "title": "Pentakill in the Wild Rift #Malphite",
-    "kind": "search",
-    "start": 28.3,
+    "creator": "Tiarty - China Wild Rift",
+    "channel": "https://www.youtube.com/channel/UCJC1TNXpRYi8zKkSFtg2-Uw",
+    "url": "https://www.youtube.com/watch?v=TLBOWNoPXts",
+    "title": "Baron Lane MALPHITE Is Super Broken Right Now - Tiarty China Wild Rift New Build & Runes",
+    "kind": "manual",
+    "start": 857.5,
     "duration": 7,
-    "source": "1920x886",
+    "source": "1920x1080",
     "checks": {
       "wildRift": "title",
-      "motion": 2.67
+      "motion": 3.07
     }
   },
   "teemo": {
@@ -72,17 +72,17 @@
   },
   "morgana": {
     "src": "clips/morgana-creator.mp4",
-    "creator": "Jeremy Hui",
-    "channel": "https://www.youtube.com/channel/UCi3F_xBJShy6eA2vWH4v6bw",
-    "url": "https://www.youtube.com/watch?v=QDSNQvrWDGM",
-    "title": "Wild Rift - Morgana Pentakill",
-    "kind": "search",
-    "start": 9.4,
+    "creator": "Tiarty - China Wild Rift",
+    "channel": "https://www.youtube.com/channel/UCJC1TNXpRYi8zKkSFtg2-Uw",
+    "url": "https://www.youtube.com/watch?v=eeKqbkhuJi4",
+    "title": "MORGANA Mid Lane Is Dominating Top Tier - Tiarty China Wild Rift New Build & Runes",
+    "kind": "manual",
+    "start": 426,
     "duration": 7,
-    "source": "1920x864",
+    "source": "1920x1080",
     "checks": {
       "wildRift": "title",
-      "motion": 2.45
+      "motion": 4.44
     }
   },
   "galio": {
@@ -331,17 +331,17 @@
   },
   "ashe": {
     "src": "clips/ashe-creator.mp4",
-    "creator": "Rebengga",
-    "channel": "https://www.youtube.com/channel/UCkMQiW_cWYX3g6A0B5Mxoag",
-    "url": "https://www.youtube.com/watch?v=stKHIDkrWp8",
-    "title": "WILD RIFT ASHE COMBO TUTORIAL 101 #wildrift #rebengga",
-    "kind": "short",
-    "start": 38.6,
+    "creator": "OUTSIDER WR",
+    "channel": "https://www.youtube.com/channel/UC-QXKllezN9OxLh6S-F8B9g",
+    "url": "https://www.youtube.com/watch?v=rlQl6Ia1lyo",
+    "title": "Wild Rift Ashe Dragon Lane Gameplay in Season 23 (Build & Runes)",
+    "kind": "manual",
+    "start": 13.3,
     "duration": 7,
-    "source": "1080x1920",
+    "source": "1920x1080",
     "checks": {
       "wildRift": "title",
-      "motion": 1.1
+      "motion": 4.53
     }
   },
   "darius": {
@@ -530,17 +530,17 @@
   },
   "sona": {
     "src": "clips/sona-creator.mp4",
-    "creator": "wulion",
-    "channel": "https://www.youtube.com/channel/UCDa16bnPnptsDaMY8VaPziQ",
-    "url": "https://www.youtube.com/watch?v=iih3-FK-hdo",
-    "title": "Lucian & Sona - Wild Rift",
-    "kind": "short",
-    "start": 42.8,
+    "creator": "Tiarty - China Wild Rift",
+    "channel": "https://www.youtube.com/channel/UCJC1TNXpRYi8zKkSFtg2-Uw",
+    "url": "https://www.youtube.com/watch?v=GHZzRc6TvC0",
+    "title": "Legend SONA Support Is MVP Solo Queue Perfection - Tiarty China Wild Rift New Build & Runes",
+    "kind": "manual",
+    "start": 604,
     "duration": 7,
-    "source": "1080x1920",
+    "source": "1920x1080",
     "checks": {
       "wildRift": "title",
-      "motion": 6.36
+      "motion": 5.64
     }
   },
   "ezreal": {
@@ -982,6 +982,21 @@
     "identity": {
       "verdict": "doubt",
       "evidence": "aucune barre d’incantation lisible"
+    }
+  },
+  "lissandra": {
+    "src": "clips/lissandra-creator.mp4",
+    "creator": "Tiarty - China Wild Rift",
+    "channel": "https://www.youtube.com/channel/UCJC1TNXpRYi8zKkSFtg2-Uw",
+    "url": "https://www.youtube.com/watch?v=idMUR0k-GA8",
+    "title": "Sovereign LISSANDRA Is Super Underrated Mid Queen - Tiarty China Wild Rift New Build & Runes",
+    "kind": "manual",
+    "start": 568,
+    "duration": 7,
+    "source": "1920x1080",
+    "checks": {
+      "wildRift": "title",
+      "motion": 5.44
     }
   }
 }

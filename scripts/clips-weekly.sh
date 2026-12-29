@@ -30,6 +30,8 @@ git pull -q --ff-only origin master || fail "git pull wrc-video"
 git -C ../nexus-core fetch -q origin main || fail "git fetch nexus-core"
 npm run sync || fail "sync"
 node scripts/fetch-clips.mjs --cache="$CACHE" || echo "clips : échec partiel"
+# Tout S+ peut devenir vedette entre ce passage et le rendu du soir (29/12) : la liste à signer va au log et en alerte.
+node scripts/clips-status.mjs || notify "S+ sans clip signé : illustration au rendu, voir le log"
 
 git add src/data/clips-creators.json src/data/clips-rejected.json src/data/creators.json src/data/patch.json src/data/splash.json src/data/tierlist.json
 git diff --cached --quiet || git commit -q -m "data: clips et données de la semaine (Mac)"
