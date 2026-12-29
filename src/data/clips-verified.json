@@ -105,6 +105,62 @@
       "by": "session Claude (Opus 5.5)",
       "at": "2026-12-08",
       "evidence": "planche 1 image/s du clip de 7 s : barres d’incantation « Trueshot Barrage » (2 fois) et « Arcane Shift » lues à l’écran, au-dessus du joueur qui tient la manette"
+    },
+    "reksai": {
+      "url": "https://www.youtube.com/watch?v=IibH_OnB9_A",
+      "start": 119.5,
+      "by": "session Claude (Opus 5.6)",
+      "at": "2026-12-29",
+      "evidence": "barre d’incantation « 虚空猛冲 » (ultime de Rek’Sai, cn-library, ce seul champion) sous le joueur contrôlé « 怎么都是Dinner » ; déplacement sous terre puis projection de l’ennemi"
+    },
+    "orianna": {
+      "url": "https://www.youtube.com/watch?v=YEmAd-aaXb0",
+      "start": 9.2,
+      "by": "session Claude (Opus 5.6)",
+      "at": "2026-12-29",
+      "evidence": "icône du Q (balle lancée, traînée rouge) relevée au HUD à 5 s, identique à 10120201_Orianna_1.png (Tencent) ; W et E identiques en recharge ; joueur contrôlé « iCarry »"
+    },
+    "thresh": {
+      "url": "https://www.youtube.com/watch?v=4_newX0EO60",
+      "start": 5.9,
+      "by": "session Claude (Opus 5.6)",
+      "at": "2026-12-29",
+      "evidence": "nom « 锤石 » (Thresh, client chinois) au-dessus du champion contrôlé, barre verte"
+    },
+    "syndra": {
+      "url": "https://www.youtube.com/watch?v=EiGazbyXaSg",
+      "start": 11,
+      "by": "session Claude (Opus 5.6)",
+      "at": "2026-12-29",
+      "evidence": "icône de l’ultime au HUD identique à 10240501_Syndra_R.png ; trois sphères noires autour du joueur contrôlé « iCarry »"
+    },
+    "ambessa": {
+      "url": "https://www.youtube.com/watch?v=G-kSJvdmxEU",
+      "start": 23.3,
+      "by": "session Claude (Opus 5.6)",
+      "at": "2026-12-29",
+      "evidence": "barre d’incantation « Azote Desgarrador » (Sundering Slam, Q2 d’Ambessa) sous le joueur contrôlé ; icônes Q, W et E du HUD identiques à celles de Tencent"
+    },
+    "kalista": {
+      "url": "https://www.youtube.com/watch?v=o--RgFwpyFs",
+      "start": 6.7,
+      "by": "session Claude (Opus 5.6)",
+      "at": "2026-12-29",
+      "evidence": "spectateur centré sur Kalista (lance spectrale) ; son portrait en tueur dans les annonces « Legendary! », « Shutdown! » et « QUADRA KILL! »"
+    },
+    "lulu": {
+      "url": "https://www.youtube.com/watch?v=7XQln88NQxk",
+      "start": 0,
+      "by": "session Claude (Opus 5.6)",
+      "at": "2026-12-29",
+      "evidence": "icône du Q au HUD identique à 10480201_lulu_Q.png ; Pix à côté du joueur contrôlé (barre verte)"
+    },
+    "shyvana": {
+      "url": "https://www.youtube.com/watch?v=slrB3XTC2GE",
+      "start": 32.6,
+      "by": "session Claude (Opus 5.6)",
+      "at": "2026-12-29",
+      "evidence": "spectateur : ligne active « Wagãoshadow » = chaîne WagaoShadow, portrait de Shyvana ; forme de dragon à l’écran"
     }
   }
 }
