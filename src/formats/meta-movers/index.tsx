@@ -14,10 +14,13 @@ import * as T from './timeline';
 export const DURATION = T.TOTAL;
 const week = weekLabel(data.week);
 type Role = (typeof data.roles)[number];
-const findChamp = (key: string) => data.roles.flatMap((r) => r.splus).find((c) => c.key === key);
+// Par rôle aussi : un champion S+ dans deux rôles (Hwei mid et support) y a deux win rates.
+const heroChamp = () => data.roles.find((r) => r.role === data.heroRole)?.splus.find((c) => c.key === data.hero);
 
 // ── Tampon de semaine : la date doit dire « ce n'est pas la vidéo de la semaine dernière » (Anthony, 05/11) ──
 // Lisible dès l'image 0 (pas d'opacité d'entrée) : claquement 1,15 → 1, balayage lumineux, halo qui pulse.
+// Semaine à cheval sur deux mois (« DEC 28 – JAN 3 », 14 signes) : à 112 px elle sortait du cadre.
+const STAMP_SIZE = Math.min(112, Math.floor(1230 / week.length));
 const DateStamp: React.FC = () => {
   const f = useCurrentFrame();
   const slam = useSpring(0, { damping: 9, stiffness: 180 });
@@ -26,7 +29,7 @@ const DateStamp: React.FC = () => {
   return (
     <div style={{ marginTop: 44, display: 'inline-block', position: 'relative', overflow: 'hidden', transform: `scale(${1.15 - slam * 0.15}) rotate(${(1 - slam) * -2}deg)`, padding: '16px 46px 20px', borderRadius: 26, background: `${C.bg0}e6`, border: `5px solid ${C.cyan}`, boxShadow: `0 0 ${30 + pulse * 40}px ${C.cyan}${pulse > 0.5 ? 'aa' : '66'}` }}>
       <div style={{ fontFamily: BODY, fontWeight: 800, fontSize: 34, color: C.cyan2, letterSpacing: 10, textTransform: 'uppercase' }}>This week</div>
-      <div style={{ fontFamily: TITLE, fontWeight: 900, fontSize: 112, lineHeight: 1.05, color: C.text, letterSpacing: 2, whiteSpace: 'nowrap' }}>{week.toUpperCase()}</div>
+      <div style={{ fontFamily: TITLE, fontWeight: 900, fontSize: STAMP_SIZE, lineHeight: 1.05, color: C.text, letterSpacing: 2, whiteSpace: 'nowrap' }}>{week.toUpperCase()}</div>
       <div style={{ position: 'absolute', inset: 0, background: `linear-gradient(105deg, transparent ${sweep * 140 - 30}%, #ffffff55 ${sweep * 140 - 15}%, transparent ${sweep * 140}%)`, pointerEvents: 'none' }} />
     </div>
   );
@@ -35,14 +38,14 @@ const DateStamp: React.FC = () => {
 // ── Intro : clip du n° 1 plein cadre, titre doré, semaine ─────────────────────
 const Intro: React.FC = () => {
   const f = useCurrentFrame();
-  const hero = findChamp(data.hero);
+  const hero = heroChamp();
   const titleIn = useSpring(0, { damping: 13 });
   const shine = useShine(16, 50);
   const sub = ramp(f, 24, 40);
   return (
     // Titre lisible dès l'image 0 (accroche sans son, 01/11) : scène sans fondu d'entrée, titre sans opacité, flash léger.
     <AbsoluteFill style={useSceneInOut(T.INTRO, 0, 8)}>
-      <CreatorPanel champ={data.hero} top={0} height={1920} delay={0} durationFrames={T.INTRO} dim={0.45} badgeBottom={400} />
+      <CreatorPanel champ={data.hero} top={0} height={1920} delay={0} durationFrames={T.INTRO} dim={0.45} badgeBottom={530} />
       <Flash at={2} strength={0.15} />
       <div style={{ position: 'absolute', top: 330, left: 0, right: 0, textAlign: 'center' }}>
         <Kicker delay={10}>Wild Rift · {data.rank}</Kicker>
@@ -142,7 +145,7 @@ export const MetaMovers: React.FC = () => {
   // L'accent du fond suit le champion à l'écran.
   const roleIdx = Math.floor((f - T.ROLES_START) / T.ROLE);
   const cur = f >= T.ROLES_START && roleIdx < data.roles.length ? data.roles[roleIdx] : null;
-  const star = cur ? cur.splus.find((c) => c.key === cur.spotlight) : findChamp(data.hero);
+  const star = cur ? cur.splus.find((c) => c.key === cur.spotlight) : heroChamp();
   return (
     <AbsoluteFill style={{ backgroundColor: C.bg0 }}>
       <Audio src={staticFile('audio/meta-movers.wav')} />

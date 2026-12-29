@@ -72,27 +72,31 @@ function screenReason(text, max = 150) {
 }
 
 // ── 1. Meta Movers (tier list hebdo) ──────────────────────────────────────────
+// Ordre à l'écran = win rate de la voie, comme le podium du site depuis le 10/12 (byLaneWr, generate-tierlist.mjs). Le
+// score décide du palier, jamais du rang : trié au score, Braum (53,0 %) passait devant Hwei support (54,2 %), 28/12.
+const byWr = (a, b) => (a.winRate == null) - (b.winRate == null) || (b.winRate ?? 0) - (a.winRate ?? 0) || (b.score ?? 0) - (a.score ?? 0);
 const roles = ROLES.map((role) => {
   const t = lanes[role];
-  const splus = (t.tiers.S_PLUS || []).map((c) => ({ ...champ(role, norm(c.name), c.name), reason: screenReason(c.reason?.en) }));
-  const spotlight = [...splus].sort((a, b) => b.score - a.score)[0]?.key ?? null;
+  const splus = (t.tiers.S_PLUS || []).map((c) => ({ ...champ(role, norm(c.name), c.name), reason: screenReason(c.reason?.en) })).sort(byWr);
+  const spotlight = splus[0]?.key ?? null;
   return { role: role.toUpperCase(), spotlight, splus };
 });
 const lastRun = changelog.runs.at(-1);
 const moves = lastRun.changes.filter((c) => c.from && c.to).map((c) => ({ ...champ(c.role.toLowerCase(), norm(c.name), c.name), from: c.from, to: c.to, delta: TIER_RANK[c.to] - TIER_RANK[c.from] }));
 const byHeight = (a, b) => Math.abs(b.delta) - Math.abs(a.delta) || Math.max(TIER_RANK[b.to], TIER_RANK[b.from]) - Math.max(TIER_RANK[a.to], TIER_RANK[a.from]);
-const hero = Object.values(computed.roles).flat().sort((a, b) => b.score - a.score || b.percentile - a.percentile)[0];
-const heroKey = norm(hero.name);
+// N° 1 de l'intro : meilleur win rate parmi les S+ affichés, donc toujours la vedette de son rôle.
+const hero = roles.flatMap((r) => r.splus).sort(byWr)[0];
+const heroKey = hero.key;
 // Tableau animé : le rôle qui a le plus bougé, tiers S+ → B, état avant (reconstitué depuis le journal) et après.
 const movesByRole = {}; for (const m of moves) movesByRole[m.role] = (movesByRole[m.role] || 0) + 1;
 const boardRole = Object.entries(movesByRole).sort((a, b) => b[1] - a[1])[0]?.[0] || 'TOP';
 const lane = lanes[boardRole.toLowerCase()];
 const lite = (role, c) => { const b = rowFor(role, norm(c.name)); return { key: norm(c.name), name: c.name, palette: paletteFor(norm(c.name)), winRate: b?.breakdown?.winRate ?? null }; };
-const rowsAfter = ['S_PLUS', 'S', 'A', 'B'].map((tier) => ({ tier, champs: (lane.tiers[tier] || []).map((c) => lite(boardRole.toLowerCase(), c)) }));
+const rowsAfter = ['S_PLUS', 'S', 'A', 'B'].map((tier) => ({ tier, champs: (lane.tiers[tier] || []).map((c) => lite(boardRole.toLowerCase(), c)).sort(byWr) }));
 const roleMoves = moves.filter((m) => m.role === boardRole);
 const rowsBefore = rowsAfter.map((r) => ({ tier: r.tier, champs: r.champs.filter((c) => !roleMoves.some((m) => m.key === c.key && m.to === r.tier)) }));
 for (const m of roleMoves) { const r = rowsBefore.find((x) => x.tier === m.from); if (r) r.champs.push(rowsAfter.flatMap((x) => x.champs).find((c) => c.key === m.key) || lite(boardRole.toLowerCase(), m)); }
-const movers = { ...common, hero: heroKey, roles, board: { role: boardRole, rows: rowsAfter, fromRows: rowsBefore, moved: roleMoves.map((m) => m.key) }, moves: { date: lastRun.date, ups: moves.filter((m) => m.delta > 0).sort(byHeight).slice(0, 3), downs: moves.filter((m) => m.delta < 0).sort(byHeight).slice(0, 3) } };
+const movers = { ...common, hero: heroKey, heroRole: hero.role, roles, board: { role: boardRole, rows: rowsAfter, fromRows: rowsBefore, moved: roleMoves.map((m) => m.key) }, moves: { date: lastRun.date, ups: moves.filter((m) => m.delta > 0).sort(byHeight).slice(0, 3), downs: moves.filter((m) => m.delta < 0).sort(byHeight).slice(0, 3) } };
 
 // ── 2. Duel of the Week ───────────────────────────────────────────────────────
 // ── 4. Patch : notes + effet mesuré ───────────────────────────────────────────

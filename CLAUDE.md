@@ -138,6 +138,9 @@ Rammus spectateur) ; faux rejets corrigés : statut « Charmed » sur une barre 
 barre), annonce « Rampage! » (liste `STOP`, trouvée sur le témoin Ezreal : le témoin n'est donc plus tout à fait neuf). Après
 correction : 0 faux accepté, 0 vrai rejeté, 7 vrais sur 18 en `accept`. Un rejet faux = ajouter le texte à `STOP`, rejouer le banc.
 
+**Ordre des champions = win rate de la voie (29/12)**, comme le podium du site depuis le 10/12 : cartes de chaque rôle,
+vedette, n° 1 de l'intro et tableau (`byWr`, `sync-data.mjs`). Le score ne décide que du palier.
+
 **Tout S+ doit avoir un clip signé AVANT le lundi (29/12)** : `node scripts/clips-status.mjs` (lecture seule, exit 1 s'il en
 manque). Le Mac choisit à midi sur la tier list du moment, le rendu publié part le soir sur une plus récente : la vedette
 change entre les deux. Rek'Sai et Orianna sont sorties en illustration le 28/12 alors que leurs clips étaient téléchargés,

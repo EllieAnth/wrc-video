@@ -28,7 +28,7 @@ const problem = (k) => {
 
 const missing = new Map(); let total = 0;
 for (const [role, rows] of Object.entries(computed.roles)) {
-  rows.filter((r) => r.computedTier === 'S_PLUS').sort((a, b) => b.score - a.score).forEach((r, i) => {
+  rows.filter((r) => r.computedTier === 'S_PLUS').sort((a, b) => (b.breakdown?.winRate ?? 0) - (a.breakdown?.winRate ?? 0)).forEach((r, i) => {
     total++; const k = norm(r.name), why = problem(k);
     if (why) missing.set(`${role}:${k}`, `${i === 0 ? '⛔ VEDETTE' : '⚠'} ${role} · ${r.name} : ${why}`);
   });

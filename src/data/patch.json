@@ -1,11 +1,11 @@
 {
   "patch": "7.3i",
   "week": {
-    "start": "2026-12-21",
-    "end": "2026-12-27"
+    "start": "2026-12-28",
+    "end": "2027-01-03"
   },
   "rank": "Master+",
-  "syncedAt": "2026-12-28",
+  "syncedAt": "2026-12-29",
   "version": "7.3i",
   "date": "2026-12-23",
   "notesVersion": "7.3i",
@@ -154,12 +154,12 @@
       "name": "Milio",
       "type": "buff",
       "wrBefore": 48.11,
-      "wrAfter": 51.18,
-      "wrDelta": 3.07,
-      "days": 4,
+      "wrAfter": 51.4,
+      "wrDelta": 3.29,
+      "days": 5,
       "pickBefore": 2.32,
-      "pickAfter": 3.2,
-      "pickDelta": 0.88,
+      "pickAfter": 3.21,
+      "pickDelta": 0.89,
       "palette": [
         "#ff9760",
         "#a2e09a"
@@ -170,12 +170,12 @@
       "name": "Alistar",
       "type": "buff",
       "wrBefore": 48.5,
-      "wrAfter": 49.7,
-      "wrDelta": 1.2,
-      "days": 4,
+      "wrAfter": 49.73,
+      "wrDelta": 1.23,
+      "days": 5,
       "pickBefore": 3.92,
-      "pickAfter": 4.27,
-      "pickDelta": 0.35,
+      "pickAfter": 4.13,
+      "pickDelta": 0.21,
       "palette": [
         "#9d6eff",
         "#ccb29e"
@@ -186,12 +186,12 @@
       "name": "Ezreal",
       "type": "adjust",
       "wrBefore": 51.87,
-      "wrAfter": 52.92,
-      "wrDelta": 1.05,
-      "days": 4,
+      "wrAfter": 52.85,
+      "wrDelta": 0.98,
+      "days": 5,
       "pickBefore": 16.1,
-      "pickAfter": 17.38,
-      "pickDelta": 1.28,
+      "pickAfter": 17.32,
+      "pickDelta": 1.22,
       "palette": [
         "#eeae80",
         "#a19dde"
@@ -202,15 +202,31 @@
       "name": "Seraphine",
       "type": "buff",
       "wrBefore": 48.98,
-      "wrAfter": 49.57,
-      "wrDelta": 0.59,
-      "days": 4,
+      "wrAfter": 49.71,
+      "wrDelta": 0.73,
+      "days": 5,
       "pickBefore": 7.12,
-      "pickAfter": 7.69,
-      "pickDelta": 0.57,
+      "pickAfter": 8.05,
+      "pickDelta": 0.93,
       "palette": [
         "#ff60a9",
         "#8ac2d0"
+      ]
+    },
+    {
+      "key": "fizz",
+      "name": "Fizz",
+      "type": "nerf",
+      "wrBefore": 50.57,
+      "wrAfter": 49.96,
+      "wrDelta": -0.61,
+      "days": 5,
+      "pickBefore": 3.81,
+      "pickAfter": 2.1,
+      "pickDelta": -1.71,
+      "palette": [
+        "#69bcf7",
+        "#b886de"
       ]
     },
     {
@@ -218,12 +234,12 @@
       "name": "Kayle",
       "type": "buff",
       "wrBefore": 48.65,
-      "wrAfter": 49.22,
-      "wrDelta": 0.57,
-      "days": 4,
+      "wrAfter": 49.16,
+      "wrDelta": 0.51,
+      "days": 5,
       "pickBefore": 1.72,
-      "pickAfter": 4.05,
-      "pickDelta": 2.33,
+      "pickAfter": 4.04,
+      "pickDelta": 2.32,
       "palette": [
         "#ffab6c",
         "#febd61"
@@ -236,7 +252,7 @@
       "wrBefore": 48.16,
       "wrAfter": 48.57,
       "wrDelta": 0.41,
-      "days": 4,
+      "days": 5,
       "pickBefore": 6,
       "pickAfter": 9.18,
       "pickDelta": 3.18,
@@ -250,31 +266,15 @@
       "name": "Diana",
       "type": "buff",
       "wrBefore": 50.07,
-      "wrAfter": 50.46,
-      "wrDelta": 0.39,
-      "days": 4,
+      "wrAfter": 50.15,
+      "wrDelta": 0.08,
+      "days": 5,
       "pickBefore": 1,
       "pickAfter": 1.93,
       "pickDelta": 0.93,
       "palette": [
         "#d596b0",
         "#a1a7d4"
-      ]
-    },
-    {
-      "key": "fizz",
-      "name": "Fizz",
-      "type": "nerf",
-      "wrBefore": 50.57,
-      "wrAfter": 50.38,
-      "wrDelta": -0.19,
-      "days": 4,
-      "pickBefore": 3.81,
-      "pickAfter": 2.13,
-      "pickDelta": -1.68,
-      "palette": [
-        "#69bcf7",
-        "#b886de"
       ]
     }
   ]
