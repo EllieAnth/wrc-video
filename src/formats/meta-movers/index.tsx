@@ -71,24 +71,27 @@ const RoleScene: React.FC<{ role: Role; index: number }> = ({ role, index }) => 
   const f = useCurrentFrame();
   const star = role.splus.find((c) => c.key === role.spotlight) || role.splus[0];
   const n = role.splus.length;
-  const size = n <= 3 ? 210 : n === 4 ? 185 : 160;
-  const sparkIn = ramp(f, 40, 52);
-  const reasonIn = ramp(f, 64, 78);
+  const size = n <= 4 ? 185 : 160; // plus grand, la ligne de win rate passe sous la raison
+  // Phrase de repli du site (« X holds S+ on the current patch… ») : n'apprend rien, on ne l'affiche pas.
+  const reason = star.reason && !/holds S\+ on the current patch/i.test(star.reason) ? star.reason : null;
+  // Raison avant la courbe, et au-dessus de y = 1440 : le quart bas est couvert par la légende TikTok/Reels/Shorts (30/12).
+  const reasonIn = ramp(f, 40, 52);
+  const sparkIn = ramp(f, 60, 72);
   return (
     <AbsoluteFill style={useSceneInOut(T.ROLE)}>
       <Watermark text={role.role} top={1500} />
       {/* Clip de créateur validé Wild Rift, sinon splash. Plus d'aperçu de sort Riot : ces vidéos viennent du CDN de
           LoL PC (Smolder, Meta Movers du 05/11, retour d'Anthony du 06/11). */}
-      <CreatorPanel champ={role.spotlight || star.key} top={470} height={640} delay={0} durationFrames={T.ROLE} badgeBottom={50} />
+      <CreatorPanel champ={role.spotlight || star.key} top={460} height={540} delay={0} durationFrames={T.ROLE} badgeBottom={50} />
       <SceneHead kicker={`${index + 1} / ${data.roles.length} · ${ROLE_SUB[role.role]}`} title={role.role} badge="S+" top={280} />
-      <CardRow champs={role.splus} size={size} delay={T.CARD_DELAY} stagger={T.CARD_STAGGER} star={role.spotlight} top={1130} sweepAt={T.CARD_DELAY + 30} />
-      <div style={{ position: 'absolute', left: 90, top: 1440, opacity: sparkIn, transform: `translateY(${(1 - sparkIn) * 30}px)` }}>
+      <CardRow champs={role.splus} size={size} delay={T.CARD_DELAY} stagger={T.CARD_STAGGER} star={role.spotlight} top={1020} sweepAt={T.CARD_DELAY + 30} />
+      <div style={{ position: 'absolute', left: 90, top: 1480, opacity: sparkIn, transform: `translateY(${(1 - sparkIn) * 30}px)` }}>
         <div style={{ fontFamily: BODY, fontWeight: 700, fontSize: 26, color: C.muted, letterSpacing: 4, textTransform: 'uppercase', marginBottom: 6 }}>{star.name} · win rate, last 30 days</div>
-        <Sparkline spark={star.spark} champ={star.key} width={900} height={230} delay={44} drawFrames={36} palette={star.palette as [string, string] | null} showPortrait={false} />
+        <Sparkline spark={star.spark} champ={star.key} width={900} height={230} delay={64} drawFrames={36} palette={star.palette as [string, string] | null} showPortrait={false} />
       </div>
-      {star.reason && (
-        <div style={{ position: 'absolute', left: 90, right: 90, top: 1700, fontFamily: BODY, fontWeight: 600, fontSize: 26, lineHeight: 1.3, color: C.text, opacity: reasonIn, transform: `translateY(${(1 - reasonIn) * 20}px)`, background: '#05060dcc', border: `1px solid ${C.line}`, borderRadius: 16, padding: '12px 18px' }}>
-          {star.reason.length > 150 ? star.reason.slice(0, 147).replace(/\s\S*$/, '') + '…' : star.reason}
+      {reason && (
+        <div style={{ position: 'absolute', left: 90, right: 90, top: 1310, fontFamily: BODY, fontWeight: 600, fontSize: 28, lineHeight: 1.3, color: C.text, opacity: reasonIn, transform: `translateY(${(1 - reasonIn) * 20}px)`, background: '#05060dcc', border: `1px solid ${C.line}`, borderRadius: 16, padding: '12px 18px' }}>
+          {reason.length > 150 ? reason.slice(0, 147).replace(/\s\S*$/, '') + '…' : reason}
         </div>
       )}
     </AbsoluteFill>
@@ -125,14 +128,14 @@ const ListScene: React.FC = () => {
   const label = (txt: string, col: string) => <div style={{ fontFamily: BODY, fontWeight: 800, fontSize: 32, color: col, letterSpacing: 6, textTransform: 'uppercase', margin: '8px 0 2px 8px', textShadow: `0 0 20px ${col}66` }}>{txt}</div>;
   return (
     <AbsoluteFill style={useSceneInOut(T.LIST)}>
-      <div style={{ position: 'absolute', top: 290, left: 0, right: 0, textAlign: 'center' }}>
+      <div style={{ position: 'absolute', top: 245, left: 0, right: 0, textAlign: 'center' }}>
         <div style={{ fontFamily: TITLE, fontWeight: 900, fontSize: 108, lineHeight: 1 }}><RevealWords text="ON THE MOVE" gold delay={0} stagger={4} /></div>
         <div style={{ marginTop: 8, fontFamily: BODY, fontWeight: 600, fontSize: 34, color: C.muted, opacity: sub }}>Latest shifts · all roles</div>
       </div>
-      <div style={{ position: 'absolute', top: 520, left: 90, right: 90, display: 'flex', flexDirection: 'column', gap: 16 }}>
+      <div style={{ position: 'absolute', top: 450, left: 90, right: 90, display: 'flex', flexDirection: 'column', gap: 12 }}>
         {label('Rising', C.up)}
         {data.moves.ups.map((m, i) => <MoveRow key={m.key} c={m} delay={T.ROW_DELAY + i * T.ROW_STAGGER} up />)}
-        <div style={{ height: 18 }} />
+        <div style={{ height: 4 }} />
         {label('Falling', C.down)}
         {data.moves.downs.map((m, i) => <MoveRow key={m.key} c={m} delay={T.ROW_DELAY + T.DOWNS_OFFSET + i * T.ROW_STAGGER} up={false} />)}
       </div>

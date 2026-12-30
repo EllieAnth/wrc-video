@@ -49,8 +49,10 @@ scène ou retirer `champions[].moments` casse cette lecture côté site.
 ## Meta Movers : la nouveauté d'abord (30/12)
 
 Ordre des scènes : intro → **list** (« On the move ») → les 5 rôles → board → outro. Les hausses et baisses sont la seule
-nouveauté de la semaine et arrivaient à 31 s, alors que le visionnage moyen s'arrête entre 3 et 11 s. Deux règles qui vont avec :
+nouveauté de la semaine et arrivaient à 31 s, alors que le visionnage moyen s'arrête entre 3 et 11 s. Trois règles qui vont avec :
 - **image 0 = du jeu réel et le titre** : `CreatorPanel` de l'intro avec `delay={-30}` (Meta Movers et patch) ;
+- **aucun texte utile sous y = 1440** (quart bas couvert par la légende TikTok/Reels/Shorts) : la raison du n° 1 était à 1700,
+  elle est à 1310 ; seule la courbe reste en dessous. Phrase de repli « holds S+ on the current patch » masquée ;
 - **aucune scène d'ouverture vide** : première ligne de la liste 4 images après la coupe (`ROW_DELAY`).
 
 L'effet se lit par l'échéance nexus-core `meta-movers-ordre-lecture` ; sans gain, revenir à l'ordre d'avant.
