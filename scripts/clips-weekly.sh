@@ -7,7 +7,9 @@
 # modifiés → release `clips-cache` (pré-release, ne passe jamais « Latest ») ; 4. lance render.yml, qui
 # télécharge ces mp4 avant de rendre.
 # Lancé par launchd (~/Library/LaunchAgents/com.wildriftcore.video-clips.plist, modèle dans docs/), lundi
-# 12:00 ; un Mac endormi le rattrape au réveil.
+# 12:00 ; un Mac endormi le rattrape au réveil. Un Mac ÉTEINT ne rattrape rien : le plist a donc aussi
+# RunAtLoad, et --auto (les deux déclencheurs launchd) ne lance que s'il n'y a aucune réussite depuis le
+# dernier lundi 12:00 (marqueur last-success). Un échec ne pose pas le marqueur : retenté à la session suivante.
 #
 #   bash scripts/clips-weekly.sh            # à la main, même effet
 set -uo pipefail
@@ -18,6 +20,21 @@ cd "$ROOT" || exit 1
 # natif, cache vidé en fin de run (les clips gardés vivent dans public/clips, pas dans le cache).
 LOG_DIR="$HOME/Library/Logs/wrc-video"; CACHE="$HOME/Library/Caches/wrc-video-yt"
 mkdir -p "$LOG_DIR" "$CACHE"
+STAMP="$LOG_DIR/last-success"
+# Dernier lundi 12:00 passé (un lundi matin : celui de la semaine d'avant).
+last_due() {
+  local now="$1" due
+  due="$(date -r "$now" -v-mon -v12H -v0M -v0S +%s)"
+  [ "$due" -le "$now" ] || due="$(date -r "$now" -v-7d -v-mon -v12H -v0M -v0S +%s)"
+  echo "$due"
+}
+if [ "${1:-}" = "--auto" ]; then
+  if [ "$(cat "$STAMP" 2>/dev/null || echo 0)" -ge "$(last_due "$(date +%s)")" ]; then
+    echo "$(date) — déjà fait cette semaine, rien à lancer"; exit 0
+  fi
+  # À l'ouverture de session le réseau peut manquer : attendre 5 min au plus, sinon git pull échoue.
+  for _ in $(seq 30); do git ls-remote -q origin HEAD >/dev/null 2>&1 && break; sleep 10; done
+fi
 trap 'rm -rf "$CACHE"' EXIT
 LOG="$LOG_DIR/clips-$(date +%F).log"
 exec >>"$LOG" 2>&1 </dev/null
@@ -50,5 +67,6 @@ echo "${#UP[@]} clip(s) à envoyer"
 [ ${#UP[@]} -eq 0 ] || gh release upload "$REL" "${UP[@]}" --clobber || fail "upload clips"
 
 gh workflow run render.yml || fail "lancement render.yml"
+date +%s >"$STAMP"
 echo "=== OK — render.yml lancé"
 notify "Clips envoyés, rendu lancé sur GitHub"
