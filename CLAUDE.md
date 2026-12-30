@@ -46,6 +46,15 @@ R2 : Meta Movers en tête de l'article hebdo, sur la tier list et sur les fiches
 /meta/, l'article du patch et la tier list. Le schéma `wrc.video-chapters/1` est un contrat : renommer une
 scène ou retirer `champions[].moments` casse cette lecture côté site.
 
+## Meta Movers : la nouveauté d'abord (30/12)
+
+Ordre des scènes : intro → **list** (« On the move ») → les 5 rôles → board → outro. Les hausses et baisses sont la seule
+nouveauté de la semaine et arrivaient à 31 s, alors que le visionnage moyen s'arrête entre 3 et 11 s. Deux règles qui vont avec :
+- **image 0 = du jeu réel et le titre** : `CreatorPanel` de l'intro avec `delay={-30}` (Meta Movers et patch) ;
+- **aucune scène d'ouverture vide** : première ligne de la liste 4 images après la coupe (`ROW_DELAY`).
+
+L'effet se lit par l'échéance nexus-core `meta-movers-ordre-lecture` ; sans gain, revenir à l'ordre d'avant.
+
 ## Son : bruitages seulement dans le master, musique dans les versions site et YouTube/Instagram (15/10, 21/10, 31/10)
 
 Le master (`out/<id>.mp4`, TikTok) n'a aucune musique : `synth-audio.mjs` ne pose que les bruitages (impact

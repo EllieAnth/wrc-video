@@ -26,7 +26,7 @@ const Intro: React.FC = () => {
   return (
     // Titre lisible dès l'image 0 (accroche sans son, 01/11) : scène sans fondu d'entrée, titre sans opacité, flash léger.
     <AbsoluteFill style={useSceneInOut(T.INTRO, 0, 8)}>
-      <CreatorPanel champ={headline.key} top={0} height={1920} delay={0} durationFrames={T.INTRO} dim={0.6} badgeBottom={330} />
+      <CreatorPanel champ={headline.key} top={0} height={1920} delay={-30} durationFrames={T.INTRO} dim={0.6} badgeBottom={330} />
       <Flash at={2} strength={0.15} />
       <div style={{ position: 'absolute', top: 520, left: 0, right: 0, textAlign: 'center' }}>
         <Kicker>Wild Rift · {week}</Kicker>

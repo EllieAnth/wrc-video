@@ -43,9 +43,9 @@ const Intro: React.FC = () => {
   const shine = useShine(16, 50);
   const sub = ramp(f, 24, 40);
   return (
-    // Titre lisible dès l'image 0 (accroche sans son, 01/11) : scène sans fondu d'entrée, titre sans opacité, flash léger.
+    // Jeu ET titre lisibles dès l'image 0 (delay négatif = panneau déjà ouvert, 30/12 ; titre : accroche sans son, 01/11) : scène sans fondu d'entrée, titre sans opacité, flash léger.
     <AbsoluteFill style={useSceneInOut(T.INTRO, 0, 8)}>
-      <CreatorPanel champ={data.hero} top={0} height={1920} delay={0} durationFrames={T.INTRO} dim={0.45} badgeBottom={530} />
+      <CreatorPanel champ={data.hero} top={0} height={1920} delay={-30} durationFrames={T.INTRO} dim={0.45} badgeBottom={530} />
       <Flash at={2} strength={0.15} />
       <div style={{ position: 'absolute', top: 330, left: 0, right: 0, textAlign: 'center' }}>
         <Kicker delay={10}>Wild Rift · {data.rank}</Kicker>
@@ -149,13 +149,13 @@ export const MetaMovers: React.FC = () => {
   return (
     <AbsoluteFill style={{ backgroundColor: C.bg0 }}>
       <Audio src={staticFile('audio/meta-movers.wav')} />
-      <Background accent={star?.palette?.[0]} accent2={star?.palette?.[1]} pulse={f >= T.BOARD_START ? 1 : 0} />
+      <Background accent={star?.palette?.[0]} accent2={star?.palette?.[1]} pulse={f >= T.BOARD_START || (f >= T.LIST_START && f < T.ROLES_START) ? 1 : 0} />
       <Sequence durationInFrames={T.INTRO}><Intro /></Sequence>
+      <Sequence from={T.LIST_START} durationInFrames={T.LIST}><ListScene /></Sequence>
       {data.roles.map((role, i) => (
         <Sequence key={role.role} from={T.ROLES_START + i * T.ROLE} durationInFrames={T.ROLE}><RoleScene role={role} index={i} /></Sequence>
       ))}
       <Sequence from={T.BOARD_START} durationInFrames={T.BOARD}><BoardScene /></Sequence>
-      <Sequence from={T.LIST_START} durationInFrames={T.LIST}><ListScene /></Sequence>
       <Sequence from={T.OUTRO_START} durationInFrames={T.OUTRO}><Outro cta="Full tier list with the reason for every tier" url="/en/tierlist" sub={`Updated every week · ${week}`} /></Sequence>
       <TopBar right={`Patch ${data.patch} · ${week.toUpperCase()}`} />
       <ProgressBar marks={T.timeline.scenes.map((s) => s.start)} />
